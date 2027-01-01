@@ -12,6 +12,7 @@ import type { PropsPart } from '@/lib/props.generated';
 import { ArrowLeft, ArrowRight } from '@/components/icons';
 import { ExampleBlock } from './ExampleBlock';
 import { ComponentNav } from './ComponentNav';
+import { CopyMarkdown } from './CopyMarkdown';
 import { arDemoRegistry, demoRegistry } from '../../../demos/registry.generated';
 import { arExampleCode } from '../../../content/ar-meta.generated';
 import './showcase.css';
@@ -118,6 +119,7 @@ export function ComponentPage(props: ComponentPageProps) {
   const whenToUse = section('when-to-use');
   const accessibility = section('accessibility');
   const parity = section('platforms-code-parity');
+  const questions = section('questions');
   const category = c.categories[categoryId as keyof typeof c.categories]?.title ?? categoryId;
   const demos = demoRegistry[slug] ?? [];
   const arDemos = arDemoRegistry[slug] ?? [];
@@ -151,6 +153,7 @@ export function ComponentPage(props: ComponentPageProps) {
             <a className="cmp-link" href={STORYBOOK} target="_blank" rel="noreferrer">
               {c.component.openInStorybook} ↗
             </a>
+            <CopyMarkdown slug={slug} />
             <span className="cmp-link" dir="ltr" aria-hidden>
               import {'{'} {name} {'}'} from &apos;@dev-dga/react&apos;
             </span>
@@ -237,6 +240,17 @@ export function ComponentPage(props: ComponentPageProps) {
             </h2>
             <div className="prose prose--wide">
               <Markdown>{parity}</Markdown>
+            </div>
+          </section>
+        )}
+
+        {questions && (
+          <section className="cmp-section" aria-labelledby="questions">
+            <h2 id="questions" className="cmp-section__title">
+              {c.component.questions}
+            </h2>
+            <div className="prose">
+              <Markdown>{questions}</Markdown>
             </div>
           </section>
         )}

@@ -5,6 +5,7 @@ category: Actions & buttons
 status: stable
 description: 'Accessible React button for Saudi government platforms: nine variants, sizes, icons, a loading state, and asChild for router links. RTL and dark ready.'
 seoTitle: 'Button: accessible React button with variants and loading'
+updated: '2027-01-02'
 ---
 
 Button triggers an action. Pick a `variant` and `size`, add `startIcon`/`endIcon` or `loading`, and use `asChild` to render a link that looks like a button.
@@ -141,3 +142,21 @@ export default function Demo() {
 Button renders a native `<button>`, so focus, Enter, and Space work without extra wiring. While `loading` is set, the button exposes `aria-busy` and ignores clicks.
 
 Icon-only buttons need an `aria-label`, because the icon alone gives screen readers nothing to announce. In `asChild` mode the disabled state uses `aria-disabled` and removes the element from the tab order; you must still block the underlying action yourself. A visible focus ring shows in light and dark mode.
+
+## Questions
+
+### How do I make a link look like a button?
+
+Use `asChild` with your router's link: `<Button asChild><Link href="/apply">Apply</Link></Button>`. It stays a link, so users can open it in a second tab.
+
+### How do I stop a double submit?
+
+Set `loading` while the request runs. The button ignores clicks and announces that it is busy.
+
+### How do I add an arrow that points forward in both languages?
+
+Put the icon in `endIcon` and set `iconFlip`. The icon mirrors in an Arabic page.
+
+### Which size does Platforms Code use?
+
+Large is 40px high, medium is 32px, and small is 24px. Use large for the main action on a phone.

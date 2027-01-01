@@ -12,6 +12,7 @@ import {
 } from '@dev-dga/react';
 import { CATEGORIES } from '@/lib/catalog';
 import { useCopy } from '@/lib/i18n';
+import { GUIDES } from '@/lib/guides';
 import { localizeHref } from '@/lib/locale-routes';
 import { componentName } from '@/lib/component-names';
 import { ExternalLink } from '@/components/icons';
@@ -40,6 +41,12 @@ export function CommandPalette() {
     { value: 'accessibility', label: c.nav.accessibility, href: '/accessibility' },
     { value: 'rtl', label: c.nav.rtl, href: '/rtl' },
     { value: 'installation', label: c.command.installation, href: '/installation' },
+    ...GUIDES.map((guide) => ({
+      value: `guide-${guide.slug}`,
+      label: guide.title[locale],
+      href: `/guides/${guide.slug}`,
+      keywords: [guide.title.en, guide.title.ar],
+    })),
     {
       value: 'forms',
       label: c.command.forms,

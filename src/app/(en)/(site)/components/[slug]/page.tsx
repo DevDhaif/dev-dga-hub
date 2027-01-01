@@ -38,7 +38,7 @@ export async function generateMetadata({
   if (!found) return {};
   const content = getComponentContent(slug);
   return {
-    title: content?.frontmatter.seoTitle ?? found.meta.name,
+    title: { absolute: `${content?.frontmatter.seoTitle ?? found.meta.name} · DGA Platforms Code` },
     description: content?.frontmatter.description ?? found.meta.blurb,
     ...pageSeo(`/components/${slug}`, 'en'),
   };

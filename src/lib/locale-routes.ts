@@ -1,3 +1,5 @@
+import type { Locale } from './locale';
+
 export const LOCALIZED_PATHS = [
   '/',
   '/components',
@@ -9,6 +11,7 @@ export const LOCALIZED_PATHS = [
   '/adopt',
   '/theming',
   '/blocks',
+  '/guides',
   '/theme',
   '/examples/masar',
 ] as const;
@@ -30,12 +33,17 @@ export function toEnglishPath(arPath: string): string {
 
 export function isLocalizedPath(enPath: string): boolean {
   return (
-    (LOCALIZED_PATHS as readonly string[]).includes(enPath) || enPath.startsWith('/components/')
+    (LOCALIZED_PATHS as readonly string[]).includes(enPath) ||
+    enPath.startsWith('/components/') ||
+    enPath.startsWith('/guides/')
   );
 }
 
-export function hasArabicCounterpart(pathname: string): boolean {
-  return isLocalizedPath(isArabicPath(pathname) ? toEnglishPath(pathname) : pathname);
+/** The same page in the other language, or that language's home when there is none. */
+export function otherLocalePath(pathname: string, locale: Locale): string {
+  const enPath = isArabicPath(pathname) ? toEnglishPath(pathname) : pathname;
+  const target = isLocalizedPath(enPath) ? enPath : '/';
+  return locale === 'ar' ? target : toArabicPath(target);
 }
 
 export function localizeHref(enPath: string, arabic: boolean): string {

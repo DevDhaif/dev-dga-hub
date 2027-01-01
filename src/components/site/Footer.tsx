@@ -28,6 +28,7 @@ export function Footer() {
           <p className="footer__heading">{c.footer.explore}</p>
           <Link href={href('/components')}>{c.footer.components}</Link>
           <Link href={href('/installation')}>{c.footer.installation}</Link>
+          <Link href={href('/guides')}>{c.nav.guides}</Link>
           <Link href={href('/forms')}>{c.footer.forms}</Link>
           <Link href={href('/adopt')}>{c.footer.adopt}</Link>
           <Link href={href('/theming')}>{c.topics.guide}</Link>
@@ -67,6 +68,20 @@ export function Footer() {
       <div className="shell footer__legal">
         <div>
           <p>{c.footer.disclaimer}</p>
+          <p className="footer__author">
+            {c.footer.design}{' '}
+            <a href="https://www.figma.com/@sdga" target="_blank" rel="noreferrer">
+              {c.footer.designSource}
+            </a>
+            <span aria-hidden> · </span>
+            <a
+              href="https://creativecommons.org/licenses/by/4.0/"
+              target="_blank"
+              rel="license noreferrer"
+            >
+              CC BY 4.0
+            </a>
+          </p>
           <p className="footer__author">
             {c.footer.builtBy}{' '}
             <a href={AUTHOR_PORTFOLIO} target="_blank" rel="noreferrer">

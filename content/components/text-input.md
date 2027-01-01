@@ -5,6 +5,7 @@ category: Form inputs
 status: stable
 description: 'Accessible single-line React text field with built-in label, helper text, error message, prefix and suffix adornments, and fill styles. Arabic and RTL ready.'
 seoTitle: 'TextInput: accessible React text field with label and error'
+updated: '2027-01-02'
 ---
 
 TextInput owns its label and field wiring. Use `helperText` and `errorMessage` for states, and `startAdornment`/`endAdornment` for icons or units inside the field.
@@ -97,3 +98,21 @@ export default function Demo() {
 The `label` is wired to the input with `htmlFor` and `id`, so clicking it focuses the field and screen readers announce it. `helperText` and `errorMessage` are linked through `aria-describedby`, and `error` sets `aria-invalid`. Required fields announce as required.
 
 Do not use the placeholder as the only label. It disappears on input and fails contrast requirements.
+
+## Questions
+
+### How do I build a national ID or mobile field?
+
+Set `inputMode="numeric"` and `maxLength={10}`, so that a phone shows the number keys. Add `dir="ltr"` to keep the digits in order, and check the value again on the server.
+
+### How do I show a server error?
+
+Set `error` and pass the text in `errorMessage`. The component replaces the helper text, colors the border, and links the message to the input.
+
+### How do I add +966 before the number?
+
+Put `<TextInputAffix>+966</TextInputAffix>` in `startAdornment`.
+
+### Does it work with React Hook Form?
+
+Yes. It forwards `ref`, `name`, `onChange`, and `onBlur` to the native input, so `{...register('name')}` works.

@@ -5,6 +5,7 @@ category: Form inputs
 status: stable
 description: 'React file upload with drag and drop, accept and size validation, per-file status and progress, and a compact button variant. Controlled or uncontrolled, RTL ready.'
 seoTitle: 'FileUpload: React drag-and-drop file uploader'
+updated: '2027-01-02'
 ---
 
 FileUpload works controlled or uncontrolled. Controlled, you own the `files` array, run the upload yourself, and report each file's `status`. Uncontrolled, you omit `files` and the field keeps its own list, which submits with the form. Validation uses `accept`, `maxSize`, and `maxFiles` in both modes.
@@ -174,3 +175,21 @@ export default function Demo() {
 The drop zone is also a button, so keyboard users can open the file picker with Enter or Space. Rejections are announced through a `role="alert"` list with the reason for each file.
 
 Each file row exposes its status and a labelled remove button. The field label, helper text, and error are wired like TextInput.
+
+## Questions
+
+### Does the component upload the files?
+
+No. It checks the files and gives them to you in `onFilesAdded`. You send them, then update the `status` and the progress of each file in `files`.
+
+### How do I submit files with a normal form?
+
+Leave out `files` and set `name`. The field keeps its own list, and the files go with `FormData`.
+
+### How do I allow PDF and images up to 5 MB?
+
+Set `accept="image/*,.pdf"` and `maxSize={5 * 1024 * 1024}`. The size is in bytes. Check the type and the size on the server too, because a user can skip the browser check.
+
+### How do I tell the user why a file was rejected?
+
+Read `onFilesRejected`. The component also shows the reason and announces it to screen readers.

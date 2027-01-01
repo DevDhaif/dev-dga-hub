@@ -434,7 +434,7 @@ export function ArabicRtl() {
                 <Link href={hrefFor('/components')}>{r.cta.browse}</Link>
               </Button>
               <Button asChild variant="outline" size="md">
-                <Link href="/installation">{r.cta.install}</Link>
+                <Link href={hrefFor('/installation')}>{r.cta.install}</Link>
               </Button>
             </div>
           </div>

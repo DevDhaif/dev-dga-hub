@@ -5,6 +5,7 @@ category: Data display
 status: new
 description: 'React SaudiRiyal component that renders the official Riyal symbol with SDGA-compliant amount formatting: fixed symbol position, RTL-safe sign, numerals, and tones.'
 seoTitle: 'SaudiRiyal: official Riyal symbol with correct formatting'
+updated: '2027-01-02'
 ---
 
 SaudiRiyal pins the official Riyal glyph before the number in both directions, keeps the digits left to right, and announces the currency to screen readers. Pass a `number` to format it.
@@ -161,3 +162,25 @@ export default function Demo() {
 The amount is exposed as an image with an accessible name that reads the currency and value, and the symbol glyph is `aria-hidden`. Digits stay left to right in Arabic layouts, and negative amounts keep the sign on the correct side.
 
 The component inherits font size so it scales with the surrounding text.
+
+## Questions
+
+### Why is the symbol on the left in an Arabic page?
+
+The Saudi Central Bank guideline puts the symbol to the left of the number in every language. The component keeps it there in both directions.
+
+### How do I show halalas?
+
+Set `decimals={2}`. The component adds the separators and the two digits.
+
+### How do I show only the symbol?
+
+Use `SaudiRiyalSymbol`. Set `appearance="coin"` to put it in a circle.
+
+### How do I write "1.2 million"?
+
+Pass text instead of a number: `<SaudiRiyal value="1.2 million" />`. The symbol stays to the left of the whole value.
+
+### Where do I get the SVG or the Unicode character?
+
+Read the [Saudi riyal symbol guide](/guides/saudi-riyal-symbol). It shows the character to copy and links to the official files of the Saudi Central Bank.

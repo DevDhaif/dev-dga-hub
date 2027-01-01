@@ -5,6 +5,7 @@ category: Form inputs
 status: stable
 description: 'React dropdown field with single and multiple selection, in-panel search, grouped options, and full field wiring. Built on cmdk for fast filtering in Arabic and English.'
 seoTitle: 'Dropdown: React select with search and multi-select'
+updated: '2027-01-02'
 ---
 
 Dropdown is a select field composed from `DropdownItem` children. Add `multiple` for multi-select or `searchable` for an in-panel filter.
@@ -141,3 +142,21 @@ export default function Demo() {
 The trigger reports `aria-haspopup`, and the field label, helper text, and error use the same wiring as TextInput. Inside the panel, the search input and option list follow the combobox pattern from cmdk. Arrow keys move through options, Enter toggles the highlighted one, and Escape closes.
 
 Selected values are announced, and in multiple mode each selection stays visible in the trigger.
+
+## Questions
+
+### Dropdown, Select, or Combobox?
+
+Use Select for a short list with one choice. Use Dropdown when the user must search or pick several values. Dropdown with `searchable` is the combobox of this library.
+
+### How do I find an Arabic word with different spelling?
+
+Add the other spellings in `keywords` on `DropdownItem`. For example, add "مكه" for "مكة", and the English name of the city.
+
+### What does a multi-select submit?
+
+One entry for each value, under the same `name`. Read them with `formData.getAll('name')`. In Laravel, end the name with `[]`.
+
+### How do I load the options from an API?
+
+Render the items after the data arrives. If a value is selected before that, use `getLabel` to show its text.

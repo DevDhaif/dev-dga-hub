@@ -1,4 +1,5 @@
 import { CATEGORIES, COMPONENT_COUNT } from '@/lib/catalog';
+import { GUIDES } from '@/lib/guides';
 import { SITE_URL, absoluteUrl } from '@/lib/seo';
 
 export const dynamic = 'force-static';
@@ -11,6 +12,11 @@ export function GET() {
     return `## ${cat.title}\n\n${items}`;
   }).join('\n\n');
 
+  const guides = GUIDES.map(
+    (guide) =>
+      `- [${guide.title.en}](${absoluteUrl(`/guides/${guide.slug}`)}): ${guide.summary.en}`,
+  ).join('\n');
+
   const body = `# dev-dga
 
 > An independent, MIT-licensed React 19 implementation of Saudi Arabia's DGA "Platforms Code"
@@ -21,6 +27,13 @@ Install: \`npm i @dev-dga/react @dev-dga/css @dev-dga/tokens\`
 
 Every page below also exists in Arabic under the \`/ar\` prefix
 (for example ${absoluteUrl('/ar/components/button')}).
+
+Rules for AI coding tools: ${absoluteUrl('/agents.md')}. Each component page has a Markdown version at
+${absoluteUrl('/md/')}SLUG (for example ${absoluteUrl('/md/button')}).
+
+## Guides
+
+${guides}
 
 ## Docs
 

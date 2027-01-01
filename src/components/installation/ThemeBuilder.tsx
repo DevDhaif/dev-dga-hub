@@ -13,6 +13,7 @@ import {
   TextInput,
 } from '@dev-dga/react';
 import { useCopy } from '@/lib/i18n';
+import { useHref } from '@/lib/use-href';
 import { ArrowRight } from '@/components/icons';
 import { CodeView } from '@/components/site/CodeView';
 
@@ -45,6 +46,7 @@ const IMPORT_LINE =
 
 export function ThemeBuilder() {
   const { c } = useCopy();
+  const hrefFor = useHref();
   const t = c.installPage.builder;
   const s = t.sample;
   const [values, setValues] = useState<Record<string, string>>(DEFAULTS);
@@ -159,7 +161,7 @@ export function ThemeBuilder() {
               endIcon={<ArrowRight width={16} height={16} className="rtl-flip-x" />}
               iconFlip
             >
-              <Link href="/theme">{t.openStudio}</Link>
+              <Link href={hrefFor('/theme')}>{t.openStudio}</Link>
             </Button>
           </div>
         </div>
