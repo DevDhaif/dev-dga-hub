@@ -282,6 +282,8 @@
   margin-block: 0.75rem;
 }
 .prose code {
+  direction: ltr;
+  unicode-bidi: isolate;
   font-family: var(--ddga-font-mono), var(--ddga-font-ar), monospace;
   font-size: 0.875em;
   background: var(--ddga-color-muted);
@@ -473,4 +475,18 @@
   background: var(--ddga-color-muted);
   padding: 0.05em 0.3em;
   border-radius: var(--ddga-radius-xs);
+}
+
+.cmp-link--button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.prose h3 {
+  margin-block: 1.75rem 0.5rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ddga-text-primary);
 }

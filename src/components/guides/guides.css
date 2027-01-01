@@ -33,3 +33,136 @@
   flex-wrap: wrap;
   gap: var(--ddga-space-3);
 }
+
+.guide-updated {
+  margin-block: 1rem 0;
+  font-size: var(--ddga-font-size-sm);
+  color: var(--ddga-text-secondary);
+}
+
+.guide-prose > * + * {
+  margin-block-start: 1rem;
+}
+
+.guide-more {
+  margin-block-start: 3.5rem;
+  padding-block-start: 2rem;
+  border-block-start: 1px solid var(--ddga-color-border);
+}
+.guide-more__title {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.guide-more ul {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-more a {
+  color: var(--ddga-text-brand);
+}
+
+.guide-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-card {
+  position: relative;
+  padding: 1.25rem;
+  border: 1px solid var(--ddga-color-border);
+  border-radius: var(--ddga-radius-md);
+  background: var(--ddga-color-card);
+}
+.guide-card:hover {
+  border-color: var(--ddga-color-primary);
+}
+.guide-card__title {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.guide-card__title a {
+  color: var(--ddga-text-primary);
+  text-decoration: none;
+}
+.guide-card__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.guide-card__summary {
+  margin: 0.5rem 0 0;
+  color: var(--ddga-text-secondary);
+  line-height: 1.6;
+}
+
+.riyal-tool {
+  display: grid;
+  grid-template-columns: minmax(9rem, 12rem) 1fr;
+  gap: 1.5rem;
+  align-items: center;
+  margin-block: 1rem 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--ddga-color-border);
+  border-radius: var(--ddga-radius-md);
+}
+.riyal-tool__preview {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--ddga-radius-md);
+  background: var(--ddga-color-muted);
+  color: var(--ddga-text-primary);
+}
+.riyal-tool__preview svg {
+  inline-size: 4.5rem;
+  block-size: auto;
+}
+.riyal-tool__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.riyal-tool__status {
+  min-block-size: 1.5rem;
+  margin: 0.75rem 0 0;
+  color: var(--ddga-text-secondary);
+}
+@media (max-width: 560px) {
+  .riyal-tool {
+    grid-template-columns: 1fr;
+  }
+  .riyal-tool__preview {
+    max-inline-size: 10rem;
+  }
+}
+
+/* `.prose code` styles inline code; the snippet's own code element must keep its layout. */
+.guide-prose .ddga-code-snippet code {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  font-size: inherit;
+}
+
+.guide-hex {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  white-space: nowrap;
+}
+.guide-hex > span {
+  inline-size: 1em;
+  block-size: 1em;
+  border: 1px solid var(--ddga-color-border);
+  border-radius: 3px;
+}

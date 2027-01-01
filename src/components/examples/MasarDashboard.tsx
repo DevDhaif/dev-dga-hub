@@ -35,6 +35,7 @@ import {
   TableRow,
 } from '@dev-dga/react';
 import { useCopy } from '@/lib/i18n';
+import { useHref } from '@/lib/use-href';
 import { Wordmark } from '@/components/site/Wordmark';
 import { ArrowLeft } from '@/components/icons';
 import './masar.css';
@@ -69,6 +70,7 @@ const I = {
 
 export function MasarDashboard({ preview = false }: { preview?: boolean } = {}) {
   const { c, locale } = useCopy();
+  const hrefFor = useHref();
   const m = c.masar;
   const t = (en: string, ar: string) => (locale === 'ar' ? ar : en);
   const [active, setActive] = useState('overview');
@@ -287,7 +289,7 @@ export function MasarDashboard({ preview = false }: { preview?: boolean } = {}) 
   return (
     <div className="masar-page shell">
       <div className="masar-page__bar">
-        <Link href="/" className="masar-page__back">
+        <Link href={hrefFor('/')} className="masar-page__back">
           <ArrowLeft className="rtl-flip-x" width={16} height={16} />
           {m.backToExamples}
         </Link>

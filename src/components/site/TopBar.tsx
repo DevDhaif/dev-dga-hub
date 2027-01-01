@@ -26,11 +26,12 @@ export function TopBar() {
     { href: '/components', label: c.nav.components },
     { href: '/blocks', label: c.nav.blocks },
     { href: '/compliance', label: c.nav.compliance },
-    { href: '/accessibility', label: c.nav.accessibility },
     { href: '/rtl', label: c.nav.rtl },
+    { href: '/guides', label: c.nav.guides },
     { href: '/installation', label: c.nav.installation },
   ];
   const mobileExtras = [
+    { href: '/accessibility', label: c.nav.accessibility },
     { href: '/examples/masar', label: c.nav.examples },
     { href: '/theming', label: c.topics.guide },
     { href: '/theme', label: c.topics.studio },

@@ -409,7 +409,7 @@ export function InstallationGuide() {
                 <Link href={hrefFor('/components')}>{t.next.browse}</Link>
               </Button>
               <Button asChild variant="outline" size="md">
-                <Link href="/blocks">{t.next.blocks}</Link>
+                <Link href={hrefFor('/blocks')}>{t.next.blocks}</Link>
               </Button>
               <Button
                 asChild

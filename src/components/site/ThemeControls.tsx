@@ -1,24 +1,21 @@
 'use client';
 
-import { usePathname, useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { PALETTES, useSettings } from '@/lib/settings';
 import { useCopy } from '@/lib/i18n';
-import { hasArabicCounterpart, isArabicPath, toArabicPath, toEnglishPath } from '@/lib/locale-routes';
+import { otherLocalePath } from '@/lib/locale-routes';
 import { Moon, Sun } from '@/components/icons';
 
 export function ThemeControls({ compact = false }: { compact?: boolean }) {
   const { mode, palette, toggleMode, setPalette } = useSettings();
   const { c, locale } = useCopy();
   const pathname = usePathname();
-  const router = useRouter();
   const paletteAria = (label: string) =>
     locale === 'ar' ? `${c.chrome.paletteWord} ${label}` : `${label} ${c.chrome.paletteWord}`;
 
-  // Language lives in the URL, so switching it is a navigation, not a state toggle.
-  const switchLanguage = () => {
-    if (isArabicPath(pathname)) router.push(toEnglishPath(pathname));
-    else if (hasArabicCounterpart(pathname)) router.push(toArabicPath(pathname));
-  };
+  // A real link, so crawlers can reach the other language from every page.
+  const other = locale === 'ar' ? 'en' : 'ar';
 
   return (
     <div className="controls" role="group" aria-label={c.chrome.displaySettings}>
@@ -40,19 +37,15 @@ export function ThemeControls({ compact = false }: { compact?: boolean }) {
         </div>
       )}
 
-      <button
-        type="button"
+      <Link
         className="seg"
-        onClick={switchLanguage}
-        aria-label={c.chrome.toggleDirection}
-        title={c.chrome.toggleDirection}
+        href={otherLocalePath(pathname, locale)}
+        hrefLang={other}
+        lang={other}
+        prefetch={false}
       >
-        <span data-on={locale === 'en'}>EN</span>
-        <span className="seg__sep" aria-hidden>
-          ·
-        </span>
-        <span data-on={locale === 'ar'}>ع</span>
-      </button>
+        {c.chrome.otherLanguage}
+      </Link>
 
       <button
         type="button"

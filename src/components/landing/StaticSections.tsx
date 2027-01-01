@@ -179,6 +179,7 @@ export function InstallSteps() {
 
 export function ExampleShowcase() {
   const { c } = useCopy();
+  const hrefFor = useHref();
   const { ref, inView } = useInView<HTMLDivElement>();
   return (
     <div className="example-card">
@@ -211,7 +212,7 @@ export function ExampleShowcase() {
         <p className="example-card__desc">{c.examples.masarDesc}</p>
         <div className="example-card__actions">
           <Button asChild size="md" endIcon={<ArrowRight width={16} height={16} />} iconFlip>
-            <Link href="/examples/masar">{c.examples.liveDemo}</Link>
+            <Link href={hrefFor('/examples/masar')}>{c.examples.liveDemo}</Link>
           </Button>
           <Button asChild variant="outline" size="md" startIcon={<Code width={16} height={16} />}>
             <a href={CODE_URL} target="_blank" rel="noreferrer">

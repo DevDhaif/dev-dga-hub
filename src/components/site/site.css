@@ -118,20 +118,14 @@
   border-radius: var(--ddga-radius-md);
   border: 1px solid var(--ddga-color-border);
   background: transparent;
-  color: var(--ddga-text-tertiary);
-  cursor: pointer;
+  color: var(--ddga-text-secondary);
+  text-decoration: none;
   font-family: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
 }
 .seg:hover {
   background: var(--ddga-color-muted);
-}
-.seg span[data-on='true'] {
-  color: var(--ddga-text-brand);
-}
-.seg__sep {
-  opacity: 0.4;
 }
 
 .topbar__searchwrap {

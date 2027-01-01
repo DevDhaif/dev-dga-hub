@@ -32,6 +32,7 @@ const en = {
     installation: 'Installation',
     blocks: 'Blocks',
     examples: 'Examples',
+    guides: 'Guides',
     templates: 'Templates',
     storybook: 'Storybook',
     search: 'Search',
@@ -272,6 +273,11 @@ const en = {
       },
     ],
   },
+  guidesTeaser: {
+    eyebrow: 'Guides',
+    title: 'Questions teams ask about Platforms Code.',
+    lead: 'Each guide answers one question, names its sources, and shows when it was last checked.',
+  },
   gallery: {
     eyebrow: 'The library',
     title: 'DGA React components',
@@ -315,6 +321,9 @@ const en = {
     noProps: 'No props of its own beyond the native element attributes.',
     accessibility: 'Accessibility',
     parity: 'Platforms Code parity',
+    questions: 'Common questions',
+    copyMarkdown: 'Copy as Markdown',
+    copiedMarkdown: 'Copied',
     related: 'Related',
   },
   faq: {
@@ -351,6 +360,8 @@ const en = {
     disclaimer:
       'Independent implementation, free to use under the MIT license. Not affiliated with, nor endorsed by, the official Saudi Digital Government Authority (DGA).',
     legalMono: 'MIT · built with @dev-dga',
+    design: 'Design adapted from',
+    designSource: 'DGA Platforms Code',
     builtBy: 'Built by',
   },
   categories: {
@@ -479,7 +490,7 @@ const en = {
     displaySettings: 'Display settings',
     brandPalette: 'Brand palette',
     paletteWord: 'palette',
-    toggleDirection: 'Toggle text direction',
+    otherLanguage: 'العربية',
     toggleTheme: 'Toggle dark mode',
   },
   installPage: {
@@ -754,7 +765,7 @@ const en = {
   rtlPage: {
     eyebrow: 'Arabic & RTL',
     title: 'Right-to-left, engineered as a first language.',
-    lead: 'Every competitor ships RTL as a dir attribute and stops there. dev-dga treats Arabic as a first-class language - Hijri calendars, abjad counters, protected letter-joining, mirrored keyboard semantics, and bidi-safe Saudi data, all live below. Flip the direction and watch the whole page respond.',
+    lead: 'Setting dir="rtl" is only the start. dev-dga treats Arabic as a first-class language - Hijri calendars, abjad counters, protected letter-joining, mirrored keyboard semantics, and bidi-safe Saudi data, all live below. Flip the direction and watch the whole page respond.',
     onThisPage: 'On this page',
     live: 'Live',
     code: 'Code',
@@ -2035,6 +2046,7 @@ const ar: typeof en = {
     installation: 'التثبيت',
     blocks: 'الكتل',
     examples: 'أمثلة',
+    guides: 'الأدلة',
     templates: 'القوالب',
     storybook: 'Storybook',
     search: 'بحث',
@@ -2047,9 +2059,9 @@ const ar: typeof en = {
   },
   hero: {
     eyebrow: 'كود منصات هيئة الحكومة الرقمية ← React 19',
-    titleA: 'نظام التصميم الحكومي السعودي،',
+    titleA: 'كود المنصات،',
     titleEm: 'بمكونات React.',
-    lead: `مكتبة واجهات حرة الاستخدام برخصة MIT لكود منصات هيئة الحكومة الرقمية: ${COMPONENT_COUNT} مكون React 19 متاح الوصول، مبني للاتجاه من اليمين إلى اليسار، وجاهز للوضع الداكن.`,
+    lead: `مكتبة واجهات لكود المنصات، نظام التصميم الموحد من هيئة الحكومة الرقمية. مجانية برخصة MIT: ${COMPONENT_COUNT} مكون React 19 متاح الوصول، مبني للاتجاه من اليمين إلى اليسار، وجاهز للوضع الداكن.`,
     browse: 'تصفح المكونات',
     installEyebrow: 'التثبيت',
     installHint: 'ثلاث حزم: المكونات، والأنماط، والرموز التصميمية.',
@@ -2273,6 +2285,11 @@ const ar: typeof en = {
       },
     ],
   },
+  guidesTeaser: {
+    eyebrow: 'الأدلة',
+    title: 'أسئلة الفرق عن كود المنصات.',
+    lead: 'كل دليل يجيب عن سؤال واحد، ويذكر مصادره وتاريخ آخر مراجعة.',
+  },
   gallery: {
     eyebrow: 'المكتبة',
     title: 'مكونات React لكود المنصات',
@@ -2315,6 +2332,9 @@ const ar: typeof en = {
     noProps: 'ليس له خصائص سوى سمات العنصر الأصلي.',
     accessibility: 'إمكانية الوصول',
     parity: 'مطابقة Platforms Code',
+    questions: 'أسئلة شائعة',
+    copyMarkdown: 'نسخ بصيغة Markdown',
+    copiedMarkdown: 'تم النسخ',
     related: 'ذات صلة',
   },
   faq: {
@@ -2351,6 +2371,8 @@ const ar: typeof en = {
     disclaimer:
       'تطبيق مستقل وحر الاستخدام برخصة MIT. غير تابع لهيئة الحكومة الرقمية السعودية الرسمية ولا معتمد منها.',
     legalMono: 'MIT · مبني بـ @dev-dga',
+    design: 'التصميم مقتبس من',
+    designSource: 'كود المنصات، هيئة الحكومة الرقمية',
     builtBy: 'من إنشاء',
   },
   categories: {
@@ -2472,7 +2494,7 @@ const ar: typeof en = {
     displaySettings: 'إعدادات العرض',
     brandPalette: 'لوحة العلامة',
     paletteWord: 'لوحة',
-    toggleDirection: 'تبديل اتجاه النص',
+    otherLanguage: 'English',
     toggleTheme: 'تبديل الوضع الداكن',
   },
   installPage: {
@@ -2746,7 +2768,7 @@ const ar: typeof en = {
   rtlPage: {
     eyebrow: 'العربية والاتجاه',
     title: 'العربية والاتجاه، مصممة كلغة أولى.',
-    lead: 'تكتفي أغلب المكتبات بخاصية dir="rtl"، بينما يتعامل dev-dga مع العربية كلغة أولى: تقويم هجري، وترقيم عربي للقوائم، واتصال حروف محمي، ودلالات لوحة مفاتيح منعكسة، وبيانات سعودية سليمة الاتجاه، كلها حية أدناه. بدّل الاتجاه وشاهد الصفحة كلها تستجيب.',
+    lead: 'خاصية dir="rtl" هي البداية فقط. يتعامل dev-dga مع العربية كلغة أولى: تقويم هجري، وترقيم عربي للقوائم، واتصال حروف محمي، ودلالات لوحة مفاتيح منعكسة، وبيانات سعودية سليمة الاتجاه، كلها حية أدناه. بدّل الاتجاه وشاهد الصفحة كلها تستجيب.',
     onThisPage: 'في هذه الصفحة',
     live: 'مباشر',
     code: 'الكود',

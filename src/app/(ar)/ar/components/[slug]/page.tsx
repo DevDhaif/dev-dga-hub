@@ -22,7 +22,7 @@ export async function generateMetadata({
   const ar = getArabicContent(slug);
   const name = componentName(slug, found.meta.name, 'ar');
   return {
-    title: ar?.seoTitle ?? name,
+    title: { absolute: `${ar?.seoTitle ?? name} · كود المنصات` },
     description: ar?.description || found.meta.blurb,
     ...pageSeo(`/components/${slug}`, 'ar'),
   };

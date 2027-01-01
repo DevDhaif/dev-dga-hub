@@ -17,6 +17,8 @@ export interface ComponentFrontmatter {
   status?: string;
   description?: string;
   seoTitle?: string;
+  /** ISO date of the last content change, for the sitemap. */
+  updated?: string;
 }
 
 export type ProseSections = Record<string, string>;
@@ -57,7 +59,10 @@ function parseBody(body: string): { intro: string; examples: Example[]; sections
     if (ex) {
       const fence = section.match(/```tsx\n([\s\S]*?)\n```/);
       if (fence) {
-        examples.push({ title: (ex[1] || `Example ${examples.length + 1}`).trim(), code: fence[1] });
+        examples.push({
+          title: (ex[1] || `Example ${examples.length + 1}`).trim(),
+          code: fence[1],
+        });
       }
       return;
     }

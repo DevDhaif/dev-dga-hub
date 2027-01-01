@@ -30,9 +30,9 @@ export const FAQ: Record<Locale, FaqItem[]> = {
     },
     {
       q: 'How is dev-dga different from platformscode-new-react?',
-      a: 'platformscode-new-react is an npm package that wraps @platformscode/core, a Stencil web component library, through Stencil’s React output target, so each component is a custom element with a generated React shim around it. Its npm listing carries no README, homepage, or source repository, and we could not establish who publishes it. The Digital Government Authority’s own Platforms Code pages distribute a PDF specification and name no npm package or repository at all, so confirm the provenance of any package yourself before depending on it. dev-dga is a native React 19 implementation with no custom-element runtime, React’s own props and types, and support for React Server Components. It is independent and does not claim to be official either.',
+      a: 'platformscode-new-react is the package that the Digital Government Authority’s developer page tells teams to install. It wraps @platformscode/core, a Stencil web component library, through Stencil’s React output target, so each component is a custom element with a generated React shim around it. Its npm listing has no README, homepage, or source repository. dev-dga is a separate and independent project: native React 19 components with no custom-element runtime, React’s own props and types, and support for React Server Components. If your entity requires the authority’s package, use that one.',
       href: '/compliance',
-      hrefLabel: 'Compare against the specification',
+      hrefLabel: 'See what each component covers',
     },
     {
       q: 'How do I install the DGA React components?',
@@ -78,9 +78,9 @@ export const FAQ: Record<Locale, FaqItem[]> = {
     },
     {
       q: 'ما الفرق بين dev-dga وحزمة platformscode-new-react؟',
-      a: 'تغلف حزمة platformscode-new-react على npm مكتبة @platformscode/core، وهي مكتبة مكونات ويب مبنية بـ Stencil، عبر مخرج React في Stencil. ويكون كل مكون فيها عنصراً مخصصاً (custom element) يحيط به غلاف React مولد. لا تحتوي صفحتها على npm على README أو موقع أو مستودع مصدري، ولم نتمكن من التأكد من الجهة الناشرة لها. وتنشر صفحات كود المنصات في هيئة الحكومة الرقمية دليلاً بصيغة PDF، ولا تذكر أي حزمة npm أو مستودع. لذلك تحقق بنفسك من مصدر أي حزمة قبل الاعتماد عليها. وتختلف dev-dga بأنها تطبيق أصلي بـ React 19: لا تحتاج إلى بيئة تشغيل للعناصر المخصصة، وتستخدم خصائص React وأنواعها مباشرة، وتدعم React Server Components. وهي أيضاً مكتبة مستقلة لا تدعي الصفة الرسمية.',
+      a: 'platformscode-new-react هي الحزمة التي تذكرها صفحة المطورين في موقع كود المنصات التابع لهيئة الحكومة الرقمية. تغلف هذه الحزمة مكتبة @platformscode/core المبنية بـ Stencil، ويكون كل مكون فيها عنصراً مخصصاً (custom element) حوله غلاف React. صفحتها على npm بدون README أو موقع أو رابط للمستودع. أما dev-dga فمشروع منفصل ومستقل: مكونات React 19 أصلية، بخصائص React وأنواعها، وتدعم React Server Components. إذا كانت جهتك تشترط حزمة الهيئة، فاستخدمها.',
       href: '/compliance',
-      hrefLabel: 'المقارنة بالمواصفة',
+      hrefLabel: 'عرض تغطية المكونات',
     },
     {
       q: 'كيف أثبت مكونات React لكود المنصات؟',

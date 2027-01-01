@@ -5,6 +5,7 @@ category: Data display
 status: new
 description: 'React DigitalStamp for Saudi government websites: the flag and statement bar, .gov.sa explainer panel, and DGA registration number, in Arabic and English.'
 seoTitle: 'DigitalStamp: official Saudi government verification bar'
+updated: '2027-01-02'
 ---
 
 DigitalStamp shows the flag and statement bar with an explainer panel. Set `extension` for the domain copy and `registrationNumber` for the DGA registration panel.
@@ -155,3 +156,21 @@ export default function Demo() {
 The explainer toggle is a button with `aria-expanded` and `aria-controls`, so the panel state is announced. The flag and marks are decorative and the statement is text.
 
 The default copy is the English SDGA text. Pass the Arabic statement and panel copy through props, as the Arabic example shows; the bar itself follows the page direction.
+
+## Questions
+
+### Can a private website use the digital stamp?
+
+No. The stamp tells visitors that the site belongs to a government entity. Use it only on an official government website, and remove it from demos that the public can open.
+
+### Where does the registration number come from?
+
+From the DGA, when it registers the platform. Pass it in `registrationNumber`, and link to the record with `registrationHref`. Without a number, the component hides that panel.
+
+### How do I show the DGA logo?
+
+Pass it in `logo`. The library doesn't include it, because the logo is a trademark of the DGA.
+
+### How do I write the Arabic text?
+
+Pass the Arabic text in `statement`, `triggerLabel`, and the title and description props. The Arabic example on this page has all of them.

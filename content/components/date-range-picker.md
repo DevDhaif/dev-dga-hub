@@ -5,6 +5,7 @@ category: Form inputs
 status: new
 description: 'Accessible React date range picker for start and end dates on one calendar, with presets, Hijri and Gregorian views, and bounds. Shares the DatePicker core.'
 seoTitle: 'DateRangePicker: React date range picker with Hijri support'
+updated: '2027-01-02'
 ---
 
 DateRangePicker selects a `{ start, end }` range and highlights the days between. It shares the Gregorian/Hijri toggle and calendar core with DatePicker.
@@ -82,3 +83,21 @@ export default function Demo() {
 The range calendar uses the same keyboard model as DatePicker. Arrow keys move, Page Up and Page Down change months, and Enter selects the start and then the end. The selected span is announced.
 
 The field label, helper text, and error follow the TextInput wiring. Presets are ordinary buttons, so they are reachable by keyboard.
+
+## Questions
+
+### How do I send the start and the end to the server?
+
+Set `startName` and `endName`. Each one submits a Gregorian `YYYY-MM-DD` string, even when the calendar shows Hijri dates.
+
+### When does `onChange` run?
+
+After the user picks both dates, or with `null` when they clear the field. Picking only the start doesn't call it.
+
+### How do I add "last 30 days"?
+
+Render a row of buttons beside the field, and set `value` when the user presses one. The Presets example on this page shows the code.
+
+### Can I show Hijri and Gregorian together?
+
+Yes. Set `showSecondaryCalendar`, and each day shows the number from the other calendar.

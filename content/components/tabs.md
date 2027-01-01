@@ -5,6 +5,7 @@ category: Navigation
 status: stable
 description: 'Accessible React tabs built on Radix with a roving tablist, icons, full-width and flush styles, overflow handling, and Arabic labels. Arrow keys move between tabs.'
 seoTitle: 'Tabs: accessible React tabs with a roving tablist'
+updated: '2027-01-02'
 ---
 
 Each `TabsTrigger` pairs with a `TabsContent` by `value`; `defaultValue` picks the first panel and arrow keys move between tabs.
@@ -163,3 +164,21 @@ export default function Demo() {
 Tabs follow the tabs pattern: `role="tablist"`, `role="tab"`, and `role="tabpanel"` with the selected tab exposed. The arrow keys move focus between tabs, Home and End jump to the ends, and the arrow keys follow the reading direction in RTL.
 
 Give the list an `aria-label`. Overflowing tabs move into a "More" menu whose label you control with `moreLabel`.
+
+## Questions
+
+### How do I keep the selected tab in the URL?
+
+Control `value` from the query string, and update the URL in `onValueChange`. Then a user can share the link to one tab.
+
+### What happens when the tabs don't fit?
+
+Set `overflow` on `TabsList`. The tabs that don't fit move into a menu, and `moreLabel` names it.
+
+### Why do the arrow keys feel reversed in Arabic?
+
+They follow the reading direction. In a right-to-left page, the left arrow moves to the next tab.
+
+### Are hidden panels in the HTML?
+
+Only the open panel is rendered. If a search engine must read a panel, set `forceMount` on `TabsContent` and hide it with CSS, or use headings in place of tabs.

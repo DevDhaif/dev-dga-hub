@@ -5,6 +5,7 @@ category: Data display
 status: stable
 description: 'Composable React data table with header, body, footer, caption, sortable and filterable headers, selectable rows, sizes, striping, and a sticky header.'
 seoTitle: 'Table: accessible React data table with sortable headers'
+updated: '2027-01-02'
 ---
 
 Build a Table from Header, Body, Row, Head, and Cell parts. Cell content is whatever you compose; headers gain `sortable` and `filterable` affordances, with the logic in your code.
@@ -280,3 +281,21 @@ export default function Demo() {
 Table renders a native `<table>`; add a `TableCaption` to name it. The scroll wrapper becomes a focusable `role="region"` when you pass `aria-label`, so keyboard users can scroll wide tables.
 
 Sortable headers expose `aria-sort`, and the toggle buttons announce their state. Selectable rows use real checkboxes with labels.
+
+## Questions
+
+### Does Table sort the rows for me?
+
+No. `sortable` adds the button and `aria-sort`. You sort the data in `onClick`, in the browser or on the server, and set `sortDirection`.
+
+### How do I keep the header visible?
+
+Set `stickyHeader` and `maxHeight` together. Without a height limit, the table has nothing to scroll inside.
+
+### How do I make the whole row a link?
+
+Put `TableRowLink` in the first cell, with `asChild` for your router's link. The row stays one tab stop.
+
+### How does a wide table work on a phone?
+
+The table scrolls sideways inside its own box. Give it an `aria-label`, so that keyboard and screen reader users can reach the scroll area.

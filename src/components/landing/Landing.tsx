@@ -11,6 +11,7 @@ import { ThemingDemo } from './ThemingDemo';
 import { RtlDemo, DarkModeDemo } from './ParityDemos';
 import { TemplateShowcase } from './TemplateShowcase';
 import { BlockTeaser } from './BlockTeaser';
+import { GuideList } from '@/components/guides/GuideList';
 import { Faq } from './Faq';
 import {
   AboutFeatures,
@@ -152,6 +153,14 @@ export function Landing() {
         tint
       >
         <CategoryTeaser />
+      </Section>
+
+      <Section
+        eyebrow={c.guidesTeaser.eyebrow}
+        title={c.guidesTeaser.title}
+        lead={c.guidesTeaser.lead}
+      >
+        <GuideList />
       </Section>
 
       <Section eyebrow={c.faq.eyebrow} title={c.faq.title} lead={c.faq.lead}>
