@@ -127,6 +127,7 @@
 }
 
 .tool-btn {
+  font-family: inherit;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
@@ -172,6 +173,7 @@
 }
 .preview__host {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   inline-size: 100%;
   padding: clamp(1.25rem, 3.5vw, 2.5rem);
@@ -193,6 +195,9 @@
   padding: clamp(1.25rem, 4vw, 2.5rem);
 }
 
+.preview__scope > * {
+  max-inline-size: 100%;
+}
 .preview__scope > *:has(.ddga-inline-alert),
 .preview__scope > .ddga-inline-alert {
   inline-size: 100%;

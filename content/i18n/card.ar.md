@@ -80,7 +80,7 @@ export default function Demo() {
           <Shield />
         </CardIcon>
         <CardTitle>آمن افتراضياً</CardTitle>
-        <CardDescription>WCAG 2.2 AA · دعم أصلي للاتجاه من اليمين إلى اليسار · جاهز للوضع الداكن.</CardDescription>
+        <CardDescription>مختبر بـ axe · دعم أصلي للاتجاه من اليمين إلى اليسار · جاهز للوضع الداكن.</CardDescription>
       </CardHeader>
       <CardContent>
         يأتي كل مكون بلبنات أساسية متاحة، ويرث السمة والاتجاه من مزود واحد.

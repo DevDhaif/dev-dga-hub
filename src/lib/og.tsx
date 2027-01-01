@@ -98,7 +98,7 @@ export function ogImage({
         <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
           <div style={{ display: 'flex', width: 28, height: 4, borderRadius: 2, background: SA_GREEN }} />
           <div style={{ display: 'flex', color: INK_2, fontSize: 24, fontWeight: 600, letterSpacing: 0.5 }}>
-            MIT · React 19 · WCAG 2.2 AA · RTL-native
+            MIT · React 19 · RTL-native · Dark mode
           </div>
         </div>
       </div>

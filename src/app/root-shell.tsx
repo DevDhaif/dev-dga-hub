@@ -28,8 +28,8 @@ const REPO_URL = 'https://github.com/DevDhaif/dev-dga-hub';
 const LIB_VERSION = pkg.dependencies['@dev-dga/react'].replace(/^\D*/, '');
 
 export const DESCRIPTION: Record<Locale, string> = {
-  en: `An independent, MIT-licensed UI component library implementing Saudi Arabia’s SDGA Platforms Code in React 19: ${COMPONENT_COUNT} accessible DGA React components, RTL-native, Arabic-first, dark-ready, WCAG 2.2 AA. Not affiliated with the official DGA.`,
-  ar: `مكتبة واجهات مستقلة برخصة MIT تطبق كود منصات هيئة الحكومة الرقمية بـ React 19، وتضم ${COMPONENT_COUNT} مكون متاح الوصول. وهي مبنية للعربية والاتجاه من اليمين إلى اليسار من الأساس، وتدعم الوضع الداكن، وتتوافق مع WCAG 2.2 AA. غير تابعة للهيئة الرسمية.`,
+  en: `An independent, MIT-licensed UI component library implementing Saudi Arabia’s SDGA Platforms Code in React 19: ${COMPONENT_COUNT} accessible DGA React components, RTL-native, Arabic-first, dark-ready. Not affiliated with the official DGA.`,
+  ar: `مكتبة واجهات مستقلة برخصة MIT تطبق كود منصات هيئة الحكومة الرقمية بـ React 19، وتضم ${COMPONENT_COUNT} مكون متاح الوصول. وهي مبنية للعربية والاتجاه من اليمين إلى اليسار من الأساس، وتدعم الوضع الداكن. غير تابعة للهيئة الرسمية.`,
 };
 
 const TITLE: Record<Locale, string> = {
@@ -54,7 +54,7 @@ const KEYWORDS: Record<Locale, string[]> = {
     'government design system',
     'Arabic React components',
     'RTL React library',
-    'WCAG 2.2 AA',
+    'accessible React components',
     'React 19',
     'Hijri date picker',
   ],
@@ -69,7 +69,7 @@ const KEYWORDS: Record<Locale, string[]> = {
     'مكونات React عربية',
     'تصميم حكومي سعودي',
     'واجهات عربية RTL',
-    'WCAG 2.2 AA',
+    'مكونات React متاحة الوصول',
     'منتقي تاريخ هجري',
   ],
 };

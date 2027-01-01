@@ -3,13 +3,13 @@ import { Accessibility } from '@/components/accessibility/Accessibility';
 import { pageAlternates } from '@/lib/seo';
 
 const DESCRIPTION =
-  'The public WCAG 2.2 AA accessibility statement for the @dev-dga design system: what we support, how we test it (axe-core + Playwright), and what stays your responsibility. Self-assessed, not third-party audited; color contrast is designed to the thresholds, not measured.';
+  'The public accessibility statement for the @dev-dga design system: what we support, how we test it (axe-core + Playwright), and what stays your responsibility. Self-assessed, not third-party audited; colors follow DGA, including a few pairs below the WCAG AA contrast ratio.';
 
 export const metadata: Metadata = {
-  title: 'Accessible React components: WCAG 2.2 AA',
+  title: 'Accessible React components: how we test them',
   description: DESCRIPTION,
   keywords: [
-    'WCAG 2.2 AA',
+    'WCAG 2.2',
     'accessible React components',
     'accessibility statement',
     'Saudi design system accessibility',

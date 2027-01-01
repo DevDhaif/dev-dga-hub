@@ -84,7 +84,7 @@ export default function Demo() {
           <Shield />
         </CardIcon>
         <CardTitle>Secure by default</CardTitle>
-        <CardDescription>WCAG 2.2 AA · RTL-native · dark-ready.</CardDescription>
+        <CardDescription>Tested with axe · RTL-native · dark-ready.</CardDescription>
       </CardHeader>
       <CardContent>
         Every component ships accessible primitives and inherits theme and direction from a single

@@ -65,6 +65,7 @@
   color: var(--ddga-text-tertiary);
 }
 .ts__reset {
+  font-family: inherit;
   border: 1px solid var(--ddga-color-border);
   background: transparent;
   color: var(--ddga-text-secondary);
@@ -150,6 +151,7 @@
   max-inline-size: 46ch;
 }
 .ts-tier__toggle {
+  font-family: inherit;
   flex: none;
   align-self: center;
   padding: 0.35rem 0.7rem;
@@ -276,6 +278,7 @@
   border-radius: var(--ddga-radius-sm);
 }
 .ts-field__step {
+  font-family: inherit;
   inline-size: 1.75rem;
   block-size: 1.5rem;
   display: grid;
@@ -405,6 +408,7 @@
   letter-spacing: normal;
 }
 .ts__mode {
+  font-family: inherit;
   border: 1px solid var(--ddga-color-border);
   background: transparent;
   color: var(--ddga-text-secondary);

@@ -31,7 +31,7 @@ export default function Demo() {
         onChange={setTags}
         placeholder="Type and press Enter"
       />
-      <p style={{ marginTop: 8, fontSize: 14, color: 'var(--ddga-color-muted)' }}>
+      <p style={{ marginTop: 8, fontSize: 14, color: 'var(--ddga-text-secondary)' }}>
         {tags.length} tag{tags.length === 1 ? '' : 's'}
       </p>
     </div>

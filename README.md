@@ -5,8 +5,8 @@
 
 A free, MIT-licensed **UI component library** implementing Saudi Arabia's
 **DGA Platforms Code** (كود المنصات) national design system in **React 19**.
-65 accessible components: bilingual (Arabic and English), RTL-native, dark-ready,
-WCAG 2.2 AA.
+65 accessible components: bilingual (Arabic and English), RTL-native, and
+dark-ready.
 
 **Docs and live demos: [dev-dga-hub.vercel.app](https://dev-dga-hub.vercel.app)** ·
 Storybook: [dev-dga.vercel.app](https://dev-dga.vercel.app) ·
@@ -29,7 +29,7 @@ Setup guide: [dev-dga-hub.vercel.app/installation](https://dev-dga-hub.vercel.ap
 - **Installation** - install the packages, then style with or without Tailwind: [/installation](https://dev-dga-hub.vercel.app/installation)
 - **Styling** - the three Tailwind recipes (none, v3, v4) and a live token-bridge demo: [/installation#styling](https://dev-dga-hub.vercel.app/installation#styling)
 - **Compliance** - every component mapped to the official DGA Platforms Code, with a coverage status: [/compliance](https://dev-dga-hub.vercel.app/compliance)
-- **Accessibility** - the WCAG 2.2 AA conformance statement (self-assessed): [/accessibility](https://dev-dga-hub.vercel.app/accessibility) · [full statement](ACCESSIBILITY.md)
+- **Accessibility** - the accessibility statement (self-assessed, WCAG 2.2 as a guide): [/accessibility](https://dev-dga-hub.vercel.app/accessibility) · [full statement](ACCESSIBILITY.md)
 - **Arabic & RTL** - RTL as a first language, with live demos: [/rtl](https://dev-dga-hub.vercel.app/rtl)
 - **Templates** - a full DGA home page built only from the library: [dev-dga-templates.vercel.app](https://dev-dga-templates.vercel.app)
 - **Storybook** - [dev-dga.vercel.app](https://dev-dga.vercel.app)

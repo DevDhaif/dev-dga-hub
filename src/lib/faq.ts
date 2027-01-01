@@ -48,9 +48,9 @@ export const FAQ: Record<Locale, FaqItem[]> = {
     },
     {
       q: 'Are the components accessible?',
-      a: `Every one of the ${COMPONENT_COUNT} components targets WCAG 2.2 AA. Menus, dialogs, and tabs wrap Radix primitives for correct ARIA and focus management, keyboard semantics are verified in Playwright, and axe-core assertions fail the build on a regression. The conformance statement is self-assessed, not third-party audited.`,
+      a: `Every one of the ${COMPONENT_COUNT} components is tested for accessibility, with WCAG 2.2 as a guide. Menus, dialogs, and tabs wrap Radix primitives for correct ARIA and focus management, keyboard semantics are verified in Playwright, and axe-core assertions fail the build on a regression. Colors follow the DGA files, and a few pairs are below the WCAG AA contrast ratio. The statement is self-assessed, not third-party audited.`,
       href: '/accessibility',
-      hrefLabel: 'Read the conformance statement',
+      hrefLabel: 'Read the accessibility statement',
     },
     {
       q: 'Is dev-dga free to use commercially?',
@@ -96,9 +96,9 @@ export const FAQ: Record<Locale, FaqItem[]> = {
     },
     {
       q: 'هل المكونات متاحة الوصول؟',
-      a: `تستهدف المكونات كلها، وعددها ${COMPONENT_COUNT}، معيار WCAG 2.2 AA. تعتمد القوائم، الحوارات، والتبويبات على أساسيات Radix لضبط ARIA وإدارة التركيز. ونختبر دلالات لوحة المفاتيح في Playwright، وتوقف فحوص axe-core البناء عند أي تراجع. والبيان تقييم ذاتي لم يخضع لتدقيق خارجي.`,
+      a: `نعم. نختبر المكونات كلها، وعددها ${COMPONENT_COUNT}، ونستخدم WCAG 2.2 مرجعاً. تعتمد القوائم، الحوارات، والتبويبات على أساسيات Radix لضبط ARIA وإدارة التركيز. ونختبر دلالات لوحة المفاتيح في Playwright، وتوقف فحوص axe-core البناء عند أي تراجع. وتتبع الألوان ملفات الهيئة، ويقل تباين أزواج قليلة منها عن حد WCAG AA. والبيان تقييم ذاتي لم يخضع لتدقيق خارجي.`,
       href: '/accessibility',
-      hrefLabel: 'قراءة بيان التوافق',
+      hrefLabel: 'قراءة بيان إمكانية الوصول',
     },
     {
       q: 'هل dev-dga حرة الاستخدام تجارياً؟',
