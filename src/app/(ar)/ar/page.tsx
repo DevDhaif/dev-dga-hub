@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Landing } from '@/components/landing/Landing';
-import { pageAlternates, serializeJsonLd } from '@/lib/seo';
+import { pageAlternates, serializeJsonLd, shareImages } from '@/lib/seo';
 import { faqJsonLd } from '@/lib/faq';
 
 const DESCRIPTION =
@@ -24,6 +24,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/', 'ar'),
   openGraph: {
+    images: shareImages('/', 'ar'),
     type: 'website',
     title: 'مكونات React لكود المنصات · مكتبة واجهات حكومية سعودية',
     description: DESCRIPTION,

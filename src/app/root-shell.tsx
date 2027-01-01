@@ -17,7 +17,7 @@ import './globals.css';
 
 import { Providers } from './providers';
 import { STORAGE_KEY } from '@/lib/storage-key';
-import { SITE_URL, languageAlternates, serializeJsonLd } from '@/lib/seo';
+import { SITE_URL, languageAlternates, serializeJsonLd, shareImages } from '@/lib/seo';
 import { dirFor, type Locale } from '@/lib/locale';
 import { ALL_COMPONENTS, COMPONENT_COUNT } from '@/lib/catalog';
 import pkg from '../../package.json';
@@ -99,8 +99,10 @@ export function rootMetadata(locale: Locale): Metadata {
       locale,
       alternateLocale: locale === 'ar' ? 'en' : 'ar',
       url: home,
+      images: shareImages('/', locale),
     },
     twitter: {
+      images: shareImages('/', locale),
       card: 'summary_large_image',
       title: TITLE[locale],
       description: DESCRIPTION[locale],

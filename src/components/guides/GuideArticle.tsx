@@ -12,8 +12,20 @@ import { RiyalTool } from './RiyalTool';
 import '../showcase/showcase.css';
 
 const LABELS = {
-  en: { eyebrow: 'Guide', toc: 'On this page', more: 'More guides', updated: 'Last checked' },
-  ar: { eyebrow: 'دليل', toc: 'في هذه الصفحة', more: 'أدلة أخرى', updated: 'آخر مراجعة' },
+  en: {
+    eyebrow: 'Guide',
+    index: 'Guides',
+    toc: 'On this page',
+    more: 'More guides',
+    updated: 'Last checked',
+  },
+  ar: {
+    eyebrow: 'دليل',
+    index: 'الأدلة',
+    toc: 'في هذه الصفحة',
+    more: 'أدلة أخرى',
+    updated: 'آخر مراجعة',
+  },
 } as const;
 
 const WIDGETS: Record<string, (locale: Locale) => ReactNode> = {
@@ -61,7 +73,17 @@ export function GuideArticle({ slug, locale }: { slug: string; locale: Locale })
   const href = (path: string) => (locale === 'ar' ? toArabicPath(path) : path);
   const url = absoluteUrl(href(`/guides/${slug}`));
 
-  const jsonLd = {
+  const trail = [
+    { name: 'dev-dga', item: absoluteUrl(href('/')) },
+    { name: t.index, item: absoluteUrl(href('/guides')) },
+    { name: entry.title[locale], item: url },
+  ];
+  const breadcrumbs = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map((item, i) => ({ '@type': 'ListItem', position: i + 1, ...item })),
+  };
+  const article = {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
     headline: entry.title[locale],
@@ -81,7 +103,7 @@ export function GuideArticle({ slug, locale }: { slug: string; locale: Locale })
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd([article, breadcrumbs]) }}
       />
       <GuideLayout
         eyebrow={t.eyebrow}

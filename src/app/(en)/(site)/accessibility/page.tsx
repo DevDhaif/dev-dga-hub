@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Accessibility } from '@/components/accessibility/Accessibility';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareImages } from '@/lib/seo';
 
 const DESCRIPTION =
   'The public accessibility statement for the @dev-dga design system: what we support, how we test it (axe-core + Playwright), and what stays your responsibility. Self-assessed, not third-party audited; colors follow DGA, including a few pairs below the WCAG AA contrast ratio.';
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/accessibility', 'en'),
   openGraph: {
+    images: shareImages('/accessibility', 'en'),
     type: 'article',
     title: 'Accessibility · dev-dga',
     description: DESCRIPTION,
