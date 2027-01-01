@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { ArabicRtl } from '@/components/rtl/ArabicRtl';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareImages } from '@/lib/seo';
 
 const DESCRIPTION =
   'العربية والاتجاه من اليمين إلى اليسار لغةً أولى، بما يتجاوز خاصية dir: تقويم هجري / أم القرى، ترقيم عربي للقوائم، اتصال حروف محمي، دلالات لوحة مفاتيح منعكسة، وبيانات سعودية سليمة الاتجاه (الهوية، الآيبان، +966). أمثلة حية ثنائية اللغة.';
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/rtl', 'ar'),
   openGraph: {
+    images: shareImages('/rtl', 'ar'),
     type: 'article',
     title: 'العربية والاتجاه · dev-dga',
     description: DESCRIPTION,

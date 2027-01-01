@@ -16,9 +16,24 @@ export function pageAlternates(enPath: string, locale: 'en' | 'ar') {
   };
 }
 
+/** Cards drawn by scripts/share-images.mjs. */
+function shareImagePath(enPath: string, locale: 'en' | 'ar'): string {
+  const hasOwnCard = /^\/(components|guides)\/./.test(enPath);
+  return `/share/${locale}${hasOwnCard ? enPath : '/default'}.png`;
+}
+
+export function shareImages(enPath: string, locale: 'en' | 'ar') {
+  return [{ url: shareImagePath(enPath, locale), width: 1200, height: 630 }];
+}
+
 export function pageSeo(enPath: string, locale: 'en' | 'ar') {
   const alternates = pageAlternates(enPath, locale);
-  return { alternates, openGraph: { url: alternates.canonical, locale } };
+  const images = shareImages(enPath, locale);
+  return {
+    alternates,
+    openGraph: { url: alternates.canonical, locale, images },
+    twitter: { card: 'summary_large_image' as const, images },
+  };
 }
 
 export function absoluteUrl(path: string): string {

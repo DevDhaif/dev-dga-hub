@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Compliance } from '@/components/compliance/Compliance';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareImages } from '@/lib/seo';
 
 const DESCRIPTION =
   'A public coverage matrix: every @dev-dga React component matched to its official Saudi DGA Platforms Code page, with a status. Covers Platforms Code components only. Independent, not affiliated with the DGA.';
@@ -18,6 +18,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/compliance', 'en'),
   openGraph: {
+    images: shareImages('/compliance', 'en'),
     type: 'article',
     title: 'Compliance & coverage · dev-dga',
     description: DESCRIPTION,

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Accessibility } from '@/components/accessibility/Accessibility';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareImages } from '@/lib/seo';
 
 const DESCRIPTION =
   'بيان إمكانية الوصول العلني لمكتبة @dev-dga: ما ندعمه، كيف نختبره (axe-core و Playwright)، وما يبقى على عاتقك. تقييم ذاتي دون تدقيق خارجي، والألوان ألوان الهيئة، ومنها أزواج قليلة يقل تباينها عن حد WCAG AA.';
@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/accessibility', 'ar'),
   openGraph: {
+    images: shareImages('/accessibility', 'ar'),
     type: 'article',
     title: 'إمكانية الوصول · dev-dga',
     description: DESCRIPTION,

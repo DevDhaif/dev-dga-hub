@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { ArabicRtl } from '@/components/rtl/ArabicRtl';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareImages } from '@/lib/seo';
 
 const DESCRIPTION =
   'Arabic and RTL done as a first language, not a dir toggle: Hijri / Umm al-Qura date pickers, abjad list counters, protected cursive letter-joining, inverted RTL keyboard semantics, logical-property mirroring, and bidi-safe Saudi data (National ID, IBAN, +966). Live, bilingual examples with copy-paste code.';
@@ -20,6 +20,7 @@ export const metadata: Metadata = {
   ],
   alternates: pageAlternates('/rtl', 'en'),
   openGraph: {
+    images: shareImages('/rtl', 'en'),
     type: 'article',
     title: 'Arabic & RTL · dev-dga',
     description: DESCRIPTION,
