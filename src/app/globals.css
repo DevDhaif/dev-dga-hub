@@ -31,6 +31,11 @@
     color: var(--ddga-sa-950);
   }
 
+  /* Inline links in guides have no class; the browser blue is unreadable in dark mode. */
+  :where(a:not([class])) {
+    color: var(--ddga-text-brand);
+  }
+
   /* Site chrome only - @dev-dga components own their :focus-visible; a blanket rule doubles their ring. */
   :where(a, button):not([class*='ddga-']):focus-visible {
     outline: 2px solid var(--ddga-text-primary);

@@ -15,7 +15,7 @@ export function GET() {
 
 > An independent, MIT-licensed React 19 implementation of Saudi Arabia's DGA "Platforms Code"
 > national design system. ${COMPONENT_COUNT} accessible components: RTL-native, Arabic-first,
-> dark-mode ready, RSC-compatible, WCAG 2.2 AA. Not affiliated with the official DGA.
+> dark-mode ready, RSC-compatible. Not affiliated with the official DGA.
 
 Install: \`npm i @dev-dga/react @dev-dga/css @dev-dga/tokens\`
 
@@ -33,7 +33,7 @@ Every page below also exists in Arabic under the \`/ar\` prefix
 - [Blocks](${absoluteUrl('/blocks')}): prebuilt UI blocks composed from the components.
 - [Theme Studio](${absoluteUrl('/theme')}): edit every --ddga-* design token live and export CSS.
 - [Arabic & RTL](${absoluteUrl('/rtl')}): Hijri calendars, abjad counters, bidi-safe Saudi data.
-- [Accessibility](${absoluteUrl('/accessibility')}): WCAG 2.2 AA conformance statement.
+- [Accessibility](${absoluteUrl('/accessibility')}): self-assessed accessibility statement, with WCAG 2.2 as a guide. Colors follow DGA, so full Level AA is not claimed.
 - [Platforms Code compliance](${absoluteUrl('/compliance')}): component-by-component parity with the official DGA Figma.
 - [Templates](https://dev-dga-templates.vercel.app/): 13 DGA page templates (home, Saudi National Day, service, about, help, FAQ, contact, search, site map, content, heavy content, form, and 404), built only from @dev-dga. Arabic and English, light and dark.
 

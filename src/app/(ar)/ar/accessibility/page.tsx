@@ -3,13 +3,13 @@ import { Accessibility } from '@/components/accessibility/Accessibility';
 import { pageAlternates } from '@/lib/seo';
 
 const DESCRIPTION =
-  'بيان توافق WCAG 2.2 AA العلني لمكتبة @dev-dga: ما ندعمه، كيف نختبره (axe-core و Playwright)، وما يبقى على عاتقك. تقييم ذاتي دون تدقيق خارجي، وتباين ألوان مصمم وفق الحدود دون قياس فعلي.';
+  'بيان إمكانية الوصول العلني لمكتبة @dev-dga: ما ندعمه، كيف نختبره (axe-core و Playwright)، وما يبقى على عاتقك. تقييم ذاتي دون تدقيق خارجي، والألوان ألوان الهيئة، ومنها أزواج قليلة يقل تباينها عن حد WCAG AA.';
 
 export const metadata: Metadata = {
-  title: 'مكونات React متاحة الوصول: WCAG 2.2 AA',
+  title: 'مكونات React متاحة الوصول: كيف نختبرها',
   description: DESCRIPTION,
   keywords: [
-    'WCAG 2.2 AA',
+    'WCAG 2.2',
     'مكونات React متاحة الوصول',
     'بيان إمكانية الوصول',
     'إمكانية وصول نظام تصميم سعودي',

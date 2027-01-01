@@ -120,6 +120,7 @@
   background: transparent;
   color: var(--ddga-text-tertiary);
   cursor: pointer;
+  font-family: inherit;
   font-size: 0.8125rem;
   font-weight: 500;
 }

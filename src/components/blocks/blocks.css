@@ -116,6 +116,7 @@
   direction: ltr;
 }
 .block__tool {
+  font-family: inherit;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;

@@ -257,6 +257,7 @@
 }
 .tb {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.5rem;
 }
 @media (min-width: 900px) {
@@ -294,6 +295,7 @@
   letter-spacing: normal;
 }
 .tb__reset {
+  font-family: inherit;
   border: 1px solid var(--ddga-color-border);
   background: transparent;
   color: var(--ddga-text-secondary);

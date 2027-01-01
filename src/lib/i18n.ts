@@ -46,7 +46,7 @@ const en = {
     eyebrow: 'SDGA Platforms Code → React 19',
     titleA: 'Saudi Arabia’s DGA design system,',
     titleEm: 'as React components.',
-    lead: `A free, MIT-licensed UI component library for Saudi Arabia’s DGA Platforms Code: ${COMPONENT_COUNT} accessible React 19 components. RTL-native, Arabic-first, dark-ready, WCAG 2.2 AA.`,
+    lead: `A free, MIT-licensed UI component library for Saudi Arabia’s DGA Platforms Code: ${COMPONENT_COUNT} accessible React 19 components. RTL-native, Arabic-first, and dark-ready.`,
     browse: 'Browse components',
     installEyebrow: 'Install',
     installHint: 'Three packages: components, styles, and tokens.',
@@ -59,7 +59,7 @@ const en = {
   proof: {
     components: 'components',
     packages: 'packages',
-    wcag: 'WCAG 2.2 AA',
+    wcag: 'Accessibility tests',
     rtl: 'RTL + Arabic',
     dark: 'Dark mode',
     react: 'React 19',
@@ -113,7 +113,7 @@ const en = {
   },
   a11y: {
     eyebrow: 'Accessibility',
-    title: 'WCAG 2.2 AA, proven by tests.',
+    title: 'Accessibility, backed by tests.',
     lead: 'Radix primitives for the hard widgets, real keyboard semantics tested in a browser, and axe assertions that fail the build.',
     cards: [
       {
@@ -845,7 +845,7 @@ const en = {
       },
       {
         tag: 'Accessibility',
-        title: 'WCAG 2.2 AA, self-assessed',
+        title: 'Accessibility, self-assessed',
         body: 'What we support, how we test it, and what stays your job.',
         cta: 'Read the statement',
       },
@@ -870,7 +870,7 @@ const en = {
     onThisPage: 'On this page',
     scope: {
       title: 'What this page claims, and what it doesn’t.',
-      body: 'It covers Platforms Code components only. It tracks coverage: whether each component has the same parts, variants, and states as the official one. Design tokens are measured separately against the official Figma variables. Per-component pixel measurements are still to come. Components with no official page are listed as extensions, and we don’t claim them as DGA-compliant.',
+      body: 'It covers Platforms Code components only. It tracks coverage: whether each component has the same parts, variants, and states as the official one. Design tokens are measured separately against the official Figma variables. Since 1.10.0, component colors and sizes are measured in a browser against the Figma files too. Components with no official page are listed as extensions, and we don’t claim them as DGA-compliant.',
     },
     independence:
       'dev-dga is an independent library, built and maintained outside the DGA. It is not affiliated with, nor endorsed by, the Saudi Digital Government Authority (DGA).',
@@ -911,7 +911,7 @@ const en = {
         'Same parts, variants, and states as the official component. That’s what this page tracks.',
       value: 'Exact values',
       valueDesc:
-        'Token values match the official Figma variables since 1.7.0. Per-component pixel measurements are still to come.',
+        'Token values match the official Figma variables since 1.7.0. In 1.10.0, we measured component colors and sizes in a browser against the Figma files and fixed most of the differences. A few remain.',
     },
     extensions: {
       title: 'Extensions',
@@ -929,13 +929,13 @@ const en = {
     lead: 'The official reference system ships no accessibility statement. This one says exactly what we support, how we test it, and what stays your job.',
     onThisPage: 'On this page',
     badges: {
-      standard: 'WCAG 2.2 Level AA',
+      standard: 'WCAG 2.2 as a guide',
       basis: 'Self-assessed',
-      version: 'As of 0.13.0',
+      version: 'As of 1.10.1',
     },
     honesty: {
       title: 'Read this first.',
-      body: 'This is our own honest assessment, not an outside audit, and there is no certified VPAT. Automated tools catch only about a third of issues. Contrast is tested in CI for token pairs, but rendered components are not measured, and changing the theme can change it. Passing automated checks is a starting point, not a guarantee.',
+      body: 'This is our own honest assessment, not an outside audit, and there is no certified VPAT. Automated tools catch only about a third of issues. Colors match the DGA Figma files, including the few pairs below the WCAG AA contrast ratio, so we don’t claim full Level AA. Changing the theme can change contrast. Passing automated checks is a starting point, not a guarantee.',
     },
     summary: {
       title: 'Summary',
@@ -950,7 +950,7 @@ const en = {
         { area: 'Reduced motion', status: 'Supported', tone: 'ok' },
         {
           area: 'Color contrast',
-          status: 'Token pairs tested, components not measured',
+          status: 'DGA colors, some pairs below AA',
           tone: 'partial',
         },
         { area: 'Target size, page structure', status: 'Shared with you', tone: 'partial' },
@@ -988,22 +988,22 @@ const en = {
     },
     testing: {
       title: 'How we test it',
-      lead: 'We assess conformance ourselves, with automated and manual tests.',
+      lead: 'We test it ourselves, with automated and manual checks.',
       methods: [
         { m: 'axe-core', c: 'Automated checks on all 64 components, in both English and Arabic.' },
         {
           m: 'Playwright',
-          c: '47 end-to-end tests for keyboard, focus, arrow keys, Escape, and RTL.',
+          c: 'More than 500 browser tests, including keyboard, focus, arrow keys, Escape, and RTL.',
         },
         { m: 'RTL gate', c: 'A test fails the build on any left/right CSS.' },
-        { m: 'Unit tests', c: '1,700+ tests across the components.' },
+        { m: 'Unit tests', c: '2,000+ tests across the components.' },
       ],
     },
     limits: {
       title: 'Known limits',
       items: [
         'No outside audit or certified VPAT, this is a self-assessment.',
-        'Rendered contrast is not measured in our tests; only token pairs are. Default colors target the thresholds, but changing the theme or using custom backgrounds can fall short, so check it yourself.',
+        'Where a DGA color pair is below the WCAG AA ratio, we use the DGA color. Examples: the current page in Breadcrumb, disabled text, and links in dark mode. Changing the theme or using custom backgrounds also changes contrast, so check it yourself.',
         'Minimum target size is met for form controls, but not audited across every component and size.',
         'Automated checks are a starting point. Test with a real screen reader and real content.',
       ],
@@ -1027,7 +1027,7 @@ const en = {
     },
     full: {
       title: 'The full statement',
-      body: 'This page is a summary. The complete statement, with the full WCAG 2.2 AA table, is in the repository.',
+      body: 'This page is a summary. The complete statement, with the table of WCAG 2.2 criteria, is in the repository.',
       cta: 'Read the full statement',
     },
     cta: {
@@ -2035,7 +2035,7 @@ const ar: typeof en = {
     eyebrow: 'كود منصات هيئة الحكومة الرقمية ← React 19',
     titleA: 'نظام التصميم الحكومي السعودي،',
     titleEm: 'بمكونات React.',
-    lead: `مكتبة واجهات حرة الاستخدام برخصة MIT لكود منصات هيئة الحكومة الرقمية: ${COMPONENT_COUNT} مكون React 19 متاح الوصول، مبني للاتجاه من اليمين إلى اليسار، جاهز للوضع الداكن، ومتوافق مع WCAG 2.2 AA.`,
+    lead: `مكتبة واجهات حرة الاستخدام برخصة MIT لكود منصات هيئة الحكومة الرقمية: ${COMPONENT_COUNT} مكون React 19 متاح الوصول، مبني للاتجاه من اليمين إلى اليسار، وجاهز للوضع الداكن.`,
     browse: 'تصفح المكونات',
     installEyebrow: 'التثبيت',
     installHint: 'ثلاث حزم: المكونات، والأنماط، والرموز التصميمية.',
@@ -2047,7 +2047,7 @@ const ar: typeof en = {
   proof: {
     components: 'مكون',
     packages: 'حزم',
-    wcag: 'WCAG 2.2 AA',
+    wcag: 'اختبارات وصول',
     rtl: 'عربي و RTL',
     dark: 'وضع داكن',
     react: 'React 19',
@@ -2101,7 +2101,7 @@ const ar: typeof en = {
   },
   a11y: {
     eyebrow: 'إمكانية الوصول',
-    title: 'توافق WCAG 2.2 AA، مثبت بالاختبار.',
+    title: 'إمكانية وصول مدعومة بالاختبارات.',
     lead: 'أساسيات Radix للعناصر المعقدة، ودلالات لوحة مفاتيح حقيقية مختبرة في المتصفح، وفحوص axe تفشل البناء عند أي تراجع.',
     cards: [
       {
@@ -2823,7 +2823,7 @@ const ar: typeof en = {
       },
       {
         tag: 'إمكانية الوصول',
-        title: 'WCAG 2.2 AA بتقييم ذاتي',
+        title: 'إمكانية الوصول بتقييم ذاتي',
         body: 'ما ندعمه، وكيف نختبره، وما يبقى على عاتقك.',
         cta: 'اقرأ البيان',
       },
@@ -2848,7 +2848,7 @@ const ar: typeof en = {
     onThisPage: 'في هذه الصفحة',
     scope: {
       title: 'ما تؤكده هذه الصفحة، وما لا تؤكده.',
-      body: 'تشمل الصفحة مكونات كود المنصات فقط، وتتابع التغطية: هل يملك كل مكون الأجزاء والتنويعات والحالات نفسها الموجودة في المكون الرسمي. وتقاس رموز التصميم منفصلة مقابل متغيرات Figma الرسمية، وستأتي قياسات البكسل لكل مكون لاحقاً. والمكونات التي ليس لها صفحة رسمية مذكورة كإضافات، ولا ندعي توافقها مع الهيئة.',
+      body: 'تشمل الصفحة مكونات كود المنصات فقط، وتتابع التغطية: هل يملك كل مكون الأجزاء والتنويعات والحالات نفسها الموجودة في المكون الرسمي. وتقاس رموز التصميم منفصلة مقابل متغيرات Figma الرسمية، ومنذ الإصدار 1.10.0 تقاس ألوان المكونات ومقاساتها في المتصفح مقابل ملفات Figma أيضاً. والمكونات التي ليس لها صفحة رسمية مذكورة كإضافات، ولا ندعي توافقها مع الهيئة.',
     },
     independence:
       'dev-dga مكتبة مستقلة تطور خارج هيئة الحكومة الرقمية. وهي غير تابعة للهيئة السعودية ولا معتمدة منها.',
@@ -2889,7 +2889,7 @@ const ar: typeof en = {
         'الأجزاء والتنويعات والحالات نفسها الموجودة في المكون الرسمي. هذا ما تتابعه هذه الصفحة.',
       value: 'القيم الدقيقة',
       valueDesc:
-        'تطابق قيم الرموز متغيرات Figma الرسمية منذ الإصدار 1.7.0. وستأتي قياسات البكسل لكل مكون لاحقاً.',
+        'تطابق قيم الرموز متغيرات Figma الرسمية منذ الإصدار 1.7.0. وفي الإصدار 1.10.0 قسنا ألوان المكونات ومقاساتها في المتصفح مقابل ملفات Figma، وأصلحنا معظم الفروقات. وبقي منها القليل.',
     },
     extensions: {
       title: 'الإضافات',
@@ -2907,13 +2907,13 @@ const ar: typeof en = {
     lead: 'لا يقدم النظام المرجعي الرسمي أي بيان لإمكانية الوصول. يوضح هذا البيان بالضبط ما ندعمه، وكيف نختبره، وما يبقى على عاتقك.',
     onThisPage: 'في هذه الصفحة',
     badges: {
-      standard: 'WCAG 2.2 المستوى AA',
+      standard: 'WCAG 2.2 مرجعاً',
       basis: 'تقييم ذاتي',
-      version: 'حتى الإصدار 0.13.0',
+      version: 'حتى الإصدار 1.10.1',
     },
     honesty: {
       title: 'اقرأ هذا أولاً.',
-      body: 'هذا تقييمنا الذاتي الصادق. لم يخضع لتدقيق خارجي، ولا يوجد VPAT معتمد. تلتقط الأدوات الآلية نحو ثلث المشكلات فقط. نختبر تباين أزواج الرموز في CI، لكننا لا نقيس تباين المكونات المعروضة. وقد يتغير التباين عند تغيير السمة. اجتياز الفحوص الآلية مجرد بداية.',
+      body: 'هذا تقييمنا الذاتي الصادق. لم يخضع لتدقيق خارجي، ولا يوجد VPAT معتمد. تلتقط الأدوات الآلية نحو ثلث المشكلات فقط. تطابق الألوان ملفات Figma الرسمية للهيئة، ومنها أزواج قليلة يقل تباينها عن حد WCAG AA. لذلك لا ندعي التوافق الكامل مع المستوى AA. وقد يتغير التباين عند تغيير السمة. اجتياز الفحوص الآلية مجرد بداية.',
     },
     summary: {
       title: 'ملخص',
@@ -2928,7 +2928,7 @@ const ar: typeof en = {
         { area: 'تقليل الحركة', status: 'مدعوم', tone: 'ok' },
         {
           area: 'تباين الألوان',
-          status: 'أزواج الرموز مختبرة، والمكونات غير مقيسة',
+          status: 'ألوان الهيئة، وبعض الأزواج أقل من AA',
           tone: 'partial',
         },
         { area: 'حجم الهدف وبنية الصفحة', status: 'مشترك معك', tone: 'partial' },
@@ -2966,22 +2966,22 @@ const ar: typeof en = {
     },
     testing: {
       title: 'كيف نختبرها',
-      lead: 'نقيّم التوافق بأنفسنا، باختبارات آلية ويدوية.',
+      lead: 'نختبرها بأنفسنا، بفحوص آلية ويدوية.',
       methods: [
         { m: 'axe-core', c: 'فحوص آلية على كل المكونات (64 مكون)، بالإنجليزية والعربية.' },
         {
           m: 'Playwright',
-          c: '47 اختبار شامل للوحة المفاتيح والتركيز والأسهم و Escape والعربية.',
+          c: 'أكثر من 500 اختبار في المتصفح، منها لوحة المفاتيح والتركيز والأسهم و Escape والعربية.',
         },
         { m: 'بوابة RTL', c: 'اختبار يفشل البناء عند أي CSS يمين/يسار.' },
-        { m: 'اختبارات الوحدة', c: 'أكثر من 1700 اختبار عبر المكونات.' },
+        { m: 'اختبارات الوحدة', c: 'أكثر من 2000 اختبار عبر المكونات.' },
       ],
     },
     limits: {
       title: 'حدود معلومة',
       items: [
         'لم تخضع المكتبة لتدقيق خارجي، ولا يوجد VPAT معتمد. هذا تقييم ذاتي.',
-        'لا نقيس تباين المكونات المعروضة في اختباراتنا، ونختبر أزواج الرموز فقط. تستهدف الألوان الافتراضية الحدود المطلوبة، لكن تغيير السمة أو الخلفيات المخصصة قد يقصر عنها. لذا تحقق منها بنفسك.',
+        'إذا قل تباين لونين من ألوان الهيئة عن حد WCAG AA، نستخدم لون الهيئة. من الأمثلة: الصفحة الحالية في Breadcrumb، والنص المعطل، والروابط في الوضع الداكن. ويتغير التباين أيضاً مع السمة أو الخلفيات المخصصة، لذا تحقق منه بنفسك.',
         'يتحقق الحد الأدنى لحجم الهدف في حقول النماذج، لكنه غير مدقق عبر كل مكون ومقاس.',
         'الفحوص الآلية بداية. اختبر بقارئ شاشة حقيقي ومحتوى حقيقي.',
       ],
@@ -3005,7 +3005,7 @@ const ar: typeof en = {
     },
     full: {
       title: 'البيان الكامل',
-      body: 'هذه الصفحة ملخص، والبيان الكامل مع جدول WCAG 2.2 AA في المستودع.',
+      body: 'هذه الصفحة ملخص، والبيان الكامل مع جدول معايير WCAG 2.2 في المستودع.',
       cta: 'اقرأ البيان الكامل',
     },
     cta: {

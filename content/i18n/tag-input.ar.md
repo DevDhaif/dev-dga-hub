@@ -27,7 +27,7 @@ export default function Demo() {
         onChange={setTags}
         placeholder="اكتب ثم اضغط Enter"
       />
-      <p style={{ marginTop: 8, fontSize: 14, color: 'var(--ddga-color-muted)' }}>
+      <p style={{ marginTop: 8, fontSize: 14, color: 'var(--ddga-text-secondary)' }}>
         {tags.length} {tags.length === 1 ? 'وسم' : 'وسوم'}
       </p>
     </div>
