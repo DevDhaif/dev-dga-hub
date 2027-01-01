@@ -168,7 +168,7 @@ const en = {
     tag: 'Template',
     open: 'Open the template',
     more: 'More page templates',
-    all: 'View all 13 templates',
+    all: 'View all 17 templates',
     allHref: 'https://dev-dga-templates.vercel.app/en',
     pages: [
       {
@@ -255,6 +255,20 @@ const en = {
         altDesktop:
           'The Saudi National Day template in English and dark mode: the card deck hero, about, and services sections.',
         altMobile: 'The Saudi National Day template in Arabic on a phone screen.',
+      },
+      {
+        name: 'Saudi Founding Day template',
+        desc: 'The same page under the Founding Day identity, in four designs: heritage photos in sepia or color, riders on beige, and a mud-brick palace on black. The footer matches each design.',
+        facts: ['@dev-dga only', 'Arabic and English', 'Four designs', 'Light and dark'],
+        href: 'https://dev-dga-templates.vercel.app/ar/founding-day',
+        shots: {
+          en: '/templates/founding-day-en-desktop-dark.jpg',
+          ar: '/templates/founding-day-ar-desktop-light.jpg',
+          mobile: '/templates/founding-day-ar-mobile-light.jpg',
+        },
+        altDesktop:
+          'The Saudi Founding Day template in English and dark mode: the photo hero, about, and services sections with pattern dividers.',
+        altMobile: 'The Saudi Founding Day template in Arabic on a phone screen.',
       },
     ],
   },
@@ -446,7 +460,7 @@ const en = {
     themeStudio: 'Theme studio: try a color, tune tokens, copy the CSS',
     blocks: 'Prebuilt blocks',
     styling: 'Styling with Tailwind',
-    templates: 'Templates: 13 government pages',
+    templates: 'Templates: 17 government pages',
   },
   // One topic, two pages: /theming explains, /theme is the tool.
   topics: {
@@ -2151,7 +2165,7 @@ const ar: typeof en = {
   templates: {
     eyebrow: 'القوالب',
     title: 'صفحات حكومية كاملة، من المكتبة وحدها.',
-    lead: '13 صفحة من قوالب كود المنصات الرسمية، مبنية من مكونات dev-dga وحدها: الصفحة الرئيسية، والخدمات، والمحتوى، والنماذج، والبحث، والمساعدة، وغيرها. كل قالب متجاوب، ويعمل بالعربية والإنجليزية وفي الوضعين الفاتح والداكن.',
+    lead: '17 صفحة من قوالب كود المنصات الرسمية، مبنية من مكونات dev-dga وحدها: الصفحة الرئيسية، والخدمات، والمحتوى، والنماذج، والبحث، والمساعدة، وغيرها. كل قالب متجاوب، ويعمل بالعربية والإنجليزية وفي الوضعين الفاتح والداكن.',
     tag: 'قالب',
     open: 'عرض القالب',
     more: 'قوالب صفحات أخرى',
@@ -2242,6 +2256,20 @@ const ar: typeof en = {
         altDesktop:
           'قالب اليوم الوطني السعودي بالعربية في الوضع الفاتح: واجهة البطاقات ومن نحن والخدمات.',
         altMobile: 'قالب اليوم الوطني السعودي بالعربية على شاشة الجوال.',
+      },
+      {
+        name: 'قالب يوم التأسيس السعودي',
+        desc: 'الصفحة نفسها بهوية يوم التأسيس، بأربعة تصاميم: صور تراثية بلون بني أو بألوانها الطبيعية، وفرسان على خلفية بيج، وقصر طيني على خلفية سوداء. لون التذييل يناسب كل تصميم.',
+        facts: ['dev-dga فقط', 'عربي وإنجليزي', 'أربعة تصاميم', 'فاتح وداكن'],
+        href: 'https://dev-dga-templates.vercel.app/ar/founding-day',
+        shots: {
+          en: '/templates/founding-day-en-desktop-dark.jpg',
+          ar: '/templates/founding-day-ar-desktop-light.jpg',
+          mobile: '/templates/founding-day-ar-mobile-light.jpg',
+        },
+        altDesktop:
+          'قالب يوم التأسيس السعودي بالعربية في الوضع الفاتح: واجهة الصور ومن نحن والخدمات مع فواصل بنقوش تراثية.',
+        altMobile: 'قالب يوم التأسيس السعودي بالعربية على شاشة الجوال.',
       },
     ],
   },
@@ -2426,7 +2454,7 @@ const ar: typeof en = {
     themeStudio: 'منسق السمة: جرب لوناً واضبط الرموز وانسخ CSS',
     blocks: 'الكتل الجاهزة',
     styling: 'التنسيق مع Tailwind',
-    templates: 'القوالب: 13 صفحة حكومية',
+    templates: 'القوالب: 17 صفحة حكومية',
   },
   topics: {
     label: 'تخصيص السمة',
