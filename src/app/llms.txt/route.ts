@@ -35,7 +35,7 @@ Every page below also exists in Arabic under the \`/ar\` prefix
 - [Arabic & RTL](${absoluteUrl('/rtl')}): Hijri calendars, abjad counters, bidi-safe Saudi data.
 - [Accessibility](${absoluteUrl('/accessibility')}): self-assessed accessibility statement, with WCAG 2.2 as a guide. Colors follow DGA, so full Level AA is not claimed.
 - [Platforms Code compliance](${absoluteUrl('/compliance')}): component-by-component parity with the official DGA Figma.
-- [Templates](https://dev-dga-templates.vercel.app/): 13 DGA page templates (home, Saudi National Day, service, about, help, FAQ, contact, search, site map, content, heavy content, form, and 404), built only from @dev-dga. Arabic and English, light and dark.
+- [Templates](https://dev-dga-templates.vercel.app/): 17 DGA page templates (home, Saudi National Day, Saudi Founding Day in four designs, service, about, help, FAQ, contact, search, site map, content, heavy content, form, and 404), built only from @dev-dga. Arabic and English, light and dark.
 
 ## Styling
 
