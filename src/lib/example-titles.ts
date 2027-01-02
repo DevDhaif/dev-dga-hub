@@ -1,9 +1,12 @@
-
 import type { Locale } from './i18n';
 
 export const EXAMPLE_TITLE_AR: Record<string, string> = {
   'Arabic (RTL)': 'العربية (RTL)',
   Basic: 'أساسي',
+  'Language and dark mode switch': 'تبديل اللغة والوضع الداكن',
+  'The 13 regions of Saudi Arabia': 'مناطق المملكة الـ13',
+  'Multi-step form': 'نموذج متعدد الخطوات',
+  'Error message in a form': 'رسالة خطأ في نموذج',
   Variants: 'الأنماط',
   Sizes: 'الأحجام',
   Tones: 'الدرجات',

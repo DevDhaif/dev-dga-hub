@@ -3,8 +3,9 @@ title: Select
 slug: select
 category: Form inputs
 status: stable
-description: 'Accessible React single-select field built on Radix, with label, helper text, error state, placeholder, and disabled options. Inherits dark mode and RTL.'
-seoTitle: 'Select: accessible React select field (Radix listbox)'
+description: 'React Select component for one choice from a list, with label, placeholder, default value, and error message. Works in forms, in Arabic RTL, and in dark mode. Built on Radix.'
+seoTitle: 'React Select component with Arabic RTL support'
+updated: '2027-01-02'
 ---
 
 Compose `Select` with `SelectItem` children, each with a stable `value`. The dropdown inherits dark mode and RTL from the provider.
@@ -29,6 +30,40 @@ export default function Demo() {
       <SelectItem value="kw">Kuwait</SelectItem>
       <SelectItem value="qa">Qatar</SelectItem>
       <SelectItem value="om">Oman</SelectItem>
+    </Select>
+  );
+}
+```
+
+## Example: The 13 regions of Saudi Arabia
+
+```tsx
+import { Select, SelectItem } from '@dev-dga/react';
+
+const REGIONS = [
+  { value: 'riyadh', label: 'Riyadh' },
+  { value: 'makkah', label: 'Makkah' },
+  { value: 'madinah', label: 'Madinah' },
+  { value: 'qassim', label: 'Qassim' },
+  { value: 'eastern', label: 'Eastern Province' },
+  { value: 'asir', label: 'Asir' },
+  { value: 'tabuk', label: 'Tabuk' },
+  { value: 'hail', label: 'Hail' },
+  { value: 'northern-borders', label: 'Northern Borders' },
+  { value: 'jazan', label: 'Jazan' },
+  { value: 'najran', label: 'Najran' },
+  { value: 'bahah', label: 'Al Bahah' },
+  { value: 'jouf', label: 'Al Jouf' },
+];
+
+export default function Demo() {
+  return (
+    <Select name="region" label="Region" placeholder="Choose a region">
+      {REGIONS.map((region) => (
+        <SelectItem key={region.value} value={region.value}>
+          {region.label}
+        </SelectItem>
+      ))}
     </Select>
   );
 }
@@ -101,3 +136,25 @@ export default function Demo() {
 The trigger is a button linked to the visible `label`, and the list opens as a listbox with keyboard navigation from Radix: arrow keys move, typing jumps to a matching option, Enter selects, and Escape closes.
 
 Helper text and errors are announced through `aria-describedby` and `aria-invalid`. The open list renders inside the provider portal, so it inherits direction and dark mode.
+
+## Questions
+
+### When do I use Select, and when Dropdown?
+
+Use Select for one choice from a short list. Use [Dropdown](/components/dropdown) when the user needs to search or to pick more than one option.
+
+### How do I set a default value?
+
+Set `defaultValue` to the `value` of an item. To control the field yourself, set `value` and `onValueChange`.
+
+### How do I read the selected value?
+
+`onValueChange` gives you the value as text, not an event. In a form, set `name` and read the value from `FormData`.
+
+### How do I add an "All" option?
+
+Set `emptyOption="All"`. It becomes the first option, and its value is an empty string.
+
+### How do I make it right-to-left?
+
+Put it inside `DgaProvider` with `dir="rtl"`. The open list takes the same direction.
