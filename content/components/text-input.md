@@ -103,7 +103,7 @@ Do not use the placeholder as the only label. It disappears on input and fails c
 
 ### How do I build a national ID or mobile field?
 
-Set `inputMode="numeric"` and `maxLength={10}`, so that a phone shows the number keys. Add `dir="ltr"` to keep the digits in order, and check the value again on the server.
+Set `inputMode="numeric"` and `maxLength={10}`, so that a phone shows the number keys. Add `dir="ltr"` to keep the digits in order, and check the value again on the server. The [Saudi ID, IBAN, and mobile guide](/guides/validate-saudi-id-iban-mobile) has the functions.
 
 ### How do I show a server error?
 

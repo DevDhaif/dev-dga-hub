@@ -18,6 +18,8 @@ const GUIDE_ART = {
   'is-platforms-code-mandatory': 'components/digital-stamp',
   'colors-and-fonts': 'sections/theming',
   'saudi-riyal-symbol': 'components/saudi-riyal',
+  'hijri-dates-javascript-react': 'components/date-picker',
+  'validate-saudi-id-iban-mobile': 'components/text-input',
   'react-ui-libraries-for-arabic': 'sections/architecture',
 };
 

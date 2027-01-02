@@ -146,6 +146,35 @@
   }
 }
 
+.hijri-tool {
+  display: grid;
+  gap: 1.5rem;
+  margin-block: 1rem 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--ddga-color-border);
+  border-radius: var(--ddga-radius-md);
+}
+.hijri-tool__input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+.hijri-tool__result {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1rem;
+  margin: 0;
+}
+.hijri-tool__result dt {
+  color: var(--ddga-text-secondary);
+}
+.hijri-tool__result dd {
+  margin: 0.25rem 0 0;
+  color: var(--ddga-text-primary);
+  font-weight: 600;
+}
+
 /* `.prose code` styles inline code; the snippet's own code element must keep its layout. */
 .guide-prose .ddga-code-snippet code {
   padding: 0;

@@ -98,7 +98,7 @@ With a `name`, the field submits a Gregorian `YYYY-MM-DD` string. `onChange` giv
 
 ### Which Hijri calendar does it use?
 
-Umm al-Qura, the official calendar in Saudi Arabia.
+Umm al-Qura, the official calendar in Saudi Arabia. To convert dates in code, read the [Hijri dates guide](/guides/hijri-dates-javascript-react).
 
 ### How do I read a date that the server sends?
 
