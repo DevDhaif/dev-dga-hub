@@ -1,6 +1,6 @@
 ---
-description: 'مكون SaudiRiyal في React يعرض رمز الريال الرسمي بتنسيق مبالغ متوافق مع SDGA: موضع ثابت للرمز، إشارة سالب صحيحة في الاتجاه من اليمين إلى اليسار، أرقام، ودرجات.'
-seoTitle: 'الريال السعودي: رمز الريال الرسمي بتنسيق صحيح'
+description: 'اعرض رمز الريال السعودي الجديد في React. ينسق SaudiRiyal المبلغ، ويثبت الرمز على يسار الرقم بالعربية والإنجليزية، ويقرأ قارئ الشاشة اسم العملة.'
+seoTitle: 'رمز الريال السعودي الجديد في React: مكون SaudiRiyal'
 ---
 
 يضع SaudiRiyal رمز الريال الرسمي على يسار الرقم في الاتجاهين، ويبقي الأرقام من اليسار إلى اليمين. يعلن المكون العملة لقارئ الشاشة. مرر قيمة من نوع `number` لينسقها المكون.
@@ -35,8 +35,7 @@ import { SaudiRiyal } from '@dev-dga/react';
 export default function Demo() {
   return (
     <p style={{ maxWidth: 460, fontSize: 16, lineHeight: 1.7, margin: 0 }}>
-      جدد رخصة مركبتك مقابل{' '}
-      <SaudiRiyal value={49.99} decimals={2} tone="brand" /> فقط، بدلاً من{' '}
+      جدد رخصة مركبتك مقابل <SaudiRiyal value={49.99} decimals={2} tone="brand" /> فقط، بدلاً من{' '}
       <SaudiRiyal value={99} decimals={2} tone="muted" />.
     </p>
   );

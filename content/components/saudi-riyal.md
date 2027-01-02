@@ -3,8 +3,8 @@ title: Saudi Riyal
 slug: saudi-riyal
 category: Data display
 status: new
-description: 'React SaudiRiyal component that renders the official Riyal symbol with SDGA-compliant amount formatting: fixed symbol position, RTL-safe sign, numerals, and tones.'
-seoTitle: 'SaudiRiyal: official Riyal symbol with correct formatting'
+description: 'Show the new Saudi riyal symbol in React. SaudiRiyal formats the amount, keeps the symbol on the left in Arabic and English, and reads the currency to screen readers.'
+seoTitle: 'Saudi riyal symbol in React: SaudiRiyal'
 updated: '2027-01-02'
 ---
 
@@ -159,7 +159,7 @@ export default function Demo() {
 
 ## Accessibility
 
-The amount is exposed as an image with an accessible name that reads the currency and value, and the symbol glyph is `aria-hidden`. Digits stay left to right in Arabic layouts, and negative amounts keep the sign on the correct side.
+Screen readers read the amount and the currency from visually hidden text, and the symbol is `aria-hidden`. Digits stay left to right in Arabic layouts, and negative amounts keep the sign on the correct side.
 
 The component inherits font size so it scales with the surrounding text.
 

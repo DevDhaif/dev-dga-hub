@@ -3,8 +3,9 @@ title: Inline Alert
 slug: inline-alert
 category: Feedback
 status: stable
-description: 'React inline alert for in-page messages: info, success, warning, and error types, a title, actions, and a dismiss button. Announced through live regions.'
-seoTitle: 'InlineAlert: React inline alert with semantic types'
+description: 'React alert component for messages inside the page: info, success, warning, and error, with a title, action buttons, and a close button. Works in Arabic RTL and dark mode.'
+seoTitle: 'React alert component: InlineAlert with RTL'
+updated: '2027-01-02'
 ---
 
 InlineAlert highlights a message without leaving the page. Set `type` for the meaning, pass a `title`, and add `onClose` to make it dismissible.
@@ -58,6 +59,44 @@ export default function Demo() {
 }
 ```
 
+## Example: Error message in a form
+
+```tsx
+import { useState, type FormEvent } from 'react';
+import { Button, InlineAlert, TextInput } from '@dev-dga/react';
+
+export default function Demo() {
+  const [failed, setFailed] = useState(false);
+
+  function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    const number = new FormData(event.currentTarget).get('number');
+    setFailed(!number);
+  }
+
+  return (
+    <form
+      noValidate
+      onSubmit={submit}
+      style={{ display: 'grid', gap: 16, inlineSize: 420, maxWidth: '100%' }}
+    >
+      {failed && (
+        <InlineAlert type="destructive" live="assertive" title="Your request was not sent">
+          Enter the request number, then try again.
+        </InlineAlert>
+      )}
+      <TextInput
+        name="number"
+        label="Request number"
+        error={failed}
+        errorMessage="Enter the request number."
+      />
+      <Button type="submit">Send</Button>
+    </form>
+  );
+}
+```
+
 ## Example: Actions & dismissible
 
 ```tsx
@@ -103,6 +142,28 @@ export default function Demo() {
 
 ## Accessibility
 
-Error and warning alerts render `role="alert"` so they interrupt, and info and success alerts render `role="status"` so they are announced politely. The icon is decorative; the type is also carried by the title and text.
+Screen readers announce the alert only when you set `live`. `live="assertive"` renders `role="alert"` and interrupts; `live="polite"` renders `role="status"` and waits. The icon is decorative, so the title and the text must carry the meaning.
 
 The dismiss button has an accessible name. Place the alert near the content it describes so the reading order makes sense.
+
+## Questions
+
+### When do I use InlineAlert, and when a toast?
+
+Use InlineAlert when the message must stay next to the content. Use [NotificationToast](/components/notification-toast) for a short confirmation that disappears, by default after four seconds.
+
+### How do I show an error message in a form?
+
+Put the alert above the fields with `type="destructive"` and `live="assertive"`, and keep the message of each field under it. The form example shows both.
+
+### Which type do I choose?
+
+Use `info` for information, `success` for a finished action, `warning` for a risk that the user can avoid, and `destructive` for a failure. Use `neutral` for the rest.
+
+### How do I close it?
+
+Set `onClose`, and a close button appears. To control it yourself, set `open` too.
+
+### How do I give it a colored background?
+
+Set `appearance="color"`. The default is white.
