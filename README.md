@@ -32,8 +32,16 @@ Setup guide: [dev-dga-hub.vercel.app/installation](https://dev-dga-hub.vercel.ap
 - **Compliance** - every component mapped to the official DGA Platforms Code, with a coverage status: [/compliance](https://dev-dga-hub.vercel.app/compliance)
 - **Accessibility** - the accessibility statement (self-assessed, WCAG 2.2 as a guide): [/accessibility](https://dev-dga-hub.vercel.app/accessibility) · [full statement](ACCESSIBILITY.md)
 - **Arabic & RTL** - RTL as a first language, with live demos: [/rtl](https://dev-dga-hub.vercel.app/rtl)
-- **Templates** - a full DGA home page built only from the library: [dev-dga-templates.vercel.app](https://dev-dga-templates.vercel.app)
+- **Templates** - 17 DGA page templates built only from the library: [dev-dga-templates.vercel.app](https://dev-dga-templates.vercel.app)
 - **Storybook** - [dev-dga.vercel.app](https://dev-dga.vercel.app)
+
+## Common tasks
+
+- [Hijri dates in JavaScript and React](https://dev-dga-hub.vercel.app/guides/hijri-dates-javascript-react): show a Hijri date, convert it to Gregorian and back, and add a date picker
+- [Validate a Saudi national ID, IBAN, and mobile number](https://dev-dga-hub.vercel.app/guides/validate-saudi-id-iban-mobile) in TypeScript
+- [Show the Saudi riyal symbol in React](https://dev-dga-hub.vercel.app/components/saudi-riyal), with the amount formatted
+- [Add Arabic RTL and dark mode](https://dev-dga-hub.vercel.app/components/dga-provider) to a React or Next.js app
+- [Build a multi-step form](https://dev-dga-hub.vercel.app/components/progress-indicator) with a React stepper
 
 ## بالعربية
 
@@ -47,6 +55,8 @@ dev-dga مكتبة مكونات React لكود المنصات، نظام الت�
 - [هل كود المنصات إلزامي؟](https://dev-dga-hub.vercel.app/ar/guides/is-platforms-code-mandatory)
 - [ألوان كود المنصات وخطوطه](https://dev-dga-hub.vercel.app/ar/guides/colors-and-fonts)
 - [رمز الريال السعودي](https://dev-dga-hub.vercel.app/ar/guides/saudi-riyal-symbol)
+- [التاريخ الهجري في JavaScript وReact، والتحويل من هجري إلى ميلادي](https://dev-dga-hub.vercel.app/ar/guides/hijri-dates-javascript-react)
+- [التحقق من رقم الهوية والآيبان والجوال](https://dev-dga-hub.vercel.app/ar/guides/validate-saudi-id-iban-mobile)
 - [قوالب صفحات حكومية](https://dev-dga-templates.vercel.app/ar)
 
 المكتبة مستقلة. هيئة الحكومة الرقمية لم تصدرها ولم تعتمدها.

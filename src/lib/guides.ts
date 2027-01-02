@@ -53,6 +53,28 @@ export const GUIDES: GuideEntry[] = [
     },
   },
   {
+    slug: 'hijri-dates-javascript-react',
+    title: {
+      en: 'Hijri dates in JavaScript and React',
+      ar: 'التاريخ الهجري في JavaScript وReact',
+    },
+    summary: {
+      en: 'Show a Hijri date, convert it to Gregorian and back, and add a date picker.',
+      ar: 'عرض التاريخ الهجري، وتحويله إلى ميلادي والعكس، وإضافة منتقي تاريخ.',
+    },
+  },
+  {
+    slug: 'validate-saudi-id-iban-mobile',
+    title: {
+      en: 'Validate a Saudi ID, IBAN, and mobile number',
+      ar: 'التحقق من رقم الهوية والآيبان والجوال',
+    },
+    summary: {
+      en: 'Short TypeScript functions, a React form, and the source of each rule.',
+      ar: 'دوال TypeScript قصيرة، ونموذج React، ومصدر كل قاعدة.',
+    },
+  },
+  {
     slug: 'react-ui-libraries-for-arabic',
     title: {
       en: 'React UI libraries for Arabic products, compared',

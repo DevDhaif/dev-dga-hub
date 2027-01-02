@@ -8,6 +8,7 @@ import { toArabicPath } from '@/lib/locale-routes';
 import type { Locale } from '@/lib/locale';
 import { absoluteUrl, serializeJsonLd } from '@/lib/seo';
 import { GuideCode, GuideLayout, GuideSection } from './GuideLayout';
+import { HijriTool } from './HijriTool';
 import { RiyalTool } from './RiyalTool';
 import '../showcase/showcase.css';
 
@@ -29,6 +30,7 @@ const LABELS = {
 } as const;
 
 const WIDGETS: Record<string, (locale: Locale) => ReactNode> = {
+  '[[hijri-tool]]': (locale) => <HijriTool locale={locale} />,
   '[[riyal-tool]]': (locale) => <RiyalTool locale={locale} />,
 };
 
